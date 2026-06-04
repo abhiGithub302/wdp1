@@ -37,7 +37,7 @@ document.write("Hello JavaScript");
 
 ---
 # Features of Javascripts
-## Characteristics of JavaScript 
+
 ### Light weight Language – 
 * Kam memory use karti hai aur fast run hoti hai.
 ### Object-Oriented Language – 
