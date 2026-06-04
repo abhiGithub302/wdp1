@@ -163,25 +163,28 @@ JavaScript supports different data types.
 
 ## Primitive Data Types
 
-### Number
+### Number 
+* Stores numeric values (integers and decimals).
 
 ```javascript
 let age = 25;
 ```
 
 ### String
+* Stores text or characters.
 
 ```javascript
 let name = "Abhi";
 ```
 
 ### Boolean
-
+* Stores true or false.
 ```javascript
 let isPassed = true;
 ```
 
 ### Undefined
+* A variable declared but not assigned a value.
 
 ```javascript
 let marks;
@@ -196,12 +199,13 @@ undefined
 ```
 
 ### Null
-
+* Represents an intentionally empty value.
 ```javascript
 let value = null;
 ```
 
 ### BigInt
+* Stores very large integers.
 
 Used for very large integer values.
 
@@ -210,9 +214,17 @@ let population = 12345678901234567890n;
 ```
 
 ---
+### Symbol –
+* Creates unique identifiers.
+
+```javascript
+let id = Symbol("id");
+```
+
+---
 
 # typeof Operator
-
+* 
 Used to check the datatype of a variable.
 
 ### Example
