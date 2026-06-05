@@ -599,113 +599,900 @@ Displays output in browser console.
 console.log("Hello");
 ```
 
-# 📚 JavaScript & AngularJS Practice Questions (54 Unique Questions)
+# JavaScript & AngularJS Unique Questions
 
-> This document contains **54 unique questions** (34 JavaScript + 20 AngularJS) compiled from multiple question papers. Repetitive questions have been removed.
+## JavaScript Questions
 
----
+### Q1. Variable Declaration
 
-## 📌 Table of Contents
-- [JavaScript Questions (Q1-Q34)](#javascript-questions-q1-q34)
-- [AngularJS Questions (Q35-Q54)](#angularjs-questions-q35-q54)
-- [Answer Key (All Answers)](#answer-key-all-answers)
+**Hindi:**
+अगर आपको लगता है कि वेरिएबल का मान बदल सकता है तो कौन सा कीवर्ड इस्तेमाल किया जाता है?
 
----
+**English:**
+If you think the value of the variable can change then which keyword is used?
 
-# JavaScript Questions (Q1-Q34)
-
----
-
-**Q1.** 
-**हिंदी:** अगर आपको लगता है कि वेरिएबल का मान बदल सकता है तो कौन सा कीवर्ड इस्तेमाल किया जाता है ?
-
-**English:** If you think the value of the variable can change then which keyword is used ?
-
-(A) Var &nbsp;&nbsp;&nbsp; (B) Const &nbsp;&nbsp;&nbsp; (C) Let &nbsp;&nbsp;&nbsp; (D) nothing
+* (A) Var
+* (B) Const
+* (C) Let
+* (D) Nothing
 
 ---
 
-**Q2.**
-**हिंदी:** निम्नलिखित में से किस प्रकार का वेरिएबल केवल एक फंक्शन के भीतर दिखाई देता है जहां इसे परिभाषित किया गया है ?
+### Q2. Local Variable
 
-**English:** Which of the following type of variable is visible only within a function where it is defined ?
+**Hindi:**
+निम्नलिखित में से किस प्रकार का वेरिएबल केवल एक फंक्शन के भीतर दिखाई देता है जहां इसे परिभाषित किया गया है?
 
-(A) ग्लोबल वेरिएबल (Global variable) &nbsp;&nbsp;&nbsp; (B) लोकल वेरिएबल (Local variable) &nbsp;&nbsp;&nbsp; (C) दोनों (A) और (B) &nbsp;&nbsp;&nbsp; (D) उपरोक्त में से कोई नहीं (None of the above)
+**English:**
+Which of the following type of variable is visible only within a function where it is defined?
 
----
-
-**Q3.**
-**हिंदी:** "This" एक ___________ है ।
-
-**English:** "This" is a ___________ .
-
-(A) कीवर्ड (Keyword) &nbsp;&nbsp;&nbsp; (B) फंक्शन (Function) &nbsp;&nbsp;&nbsp; (C) Declaration Statement &nbsp;&nbsp;&nbsp; (D) डेटा टाइप (Data Type)
+* (A) Global variable
+* (B) Local variable
+* (C) Both (A) and (B)
+* (D) None of the above
 
 ---
 
-**Q4.**
-**हिंदी:** जावास्क्रिप्ट में अलर्ट () फंक्शन का उपयोग किया जाता है :
+### Q3. This Keyword
 
-**English:** The alert() function in JavaScript is used for :
+**Hindi:**
+"This" एक ___________ है।
 
-(A) वर्चुअल अलर्ट बॉक्स प्रदर्शित करने के लिए (To display a virtual alert box) &nbsp;&nbsp;&nbsp; (B) कंसोल पर आउटपुट प्रदर्शित करने के लिए (To display output on console) &nbsp;&nbsp;&nbsp; (C) अभिव्यक्ति का मूल्यांकन करने के लिए (To evaluate the expression) &nbsp;&nbsp;&nbsp; (D) (A) और (C) दोनों (Both (A) and (C))
+**English:**
+"This" is a:
 
----
-
-**Q5.**
-**हिंदी:** डॉक्यूमेंट ऑब्जेक्ट मॉडल प्रतिनिधित्व करता है :
-
-**English:** Document Object Model represents :
-
-(A) Whole HTML Document &nbsp;&nbsp;&nbsp; (B) only `<title>` element &nbsp;&nbsp;&nbsp; (C) `<body>...</body>` element &nbsp;&nbsp;&nbsp; (D) उपरोक्त में से कोई नहीं (None of the above)
+* (A) Keyword
+* (B) Function
+* (C) Declaration Statement
+* (D) Data Type
 
 ---
 
-**Q6.**
-**हिंदी:** एक खाली स्टेटमेंट मिलने पर इंटरप्रेटर करेगा ।
+### Q4. alert() Function
 
-**English:** On encountering an empty statement the interpreter will do :
+**Hindi:**
+जावास्क्रिप्ट में alert() फंक्शन का उपयोग किया जाता है:
 
-(A) एक एरर का सामना करेगा (Encounters an error) &nbsp;&nbsp;&nbsp; (B) स्टेटमेंट्स को अनदेखा करेगा (Ignores the statements) &nbsp;&nbsp;&nbsp; (C) exception थ्रो करेगा (Throw exception) &nbsp;&nbsp;&nbsp; (D) इनमें से कोई नहीं (None of these)
+**English:**
+The alert() function in JavaScript is used for:
 
----
-
-**Q7.**
-**हिंदी:** जावास्क्रिप्ट में Confirm() method किस से संबंधित है ?
-
-**English:** Confirm() method in JavaScript belongs to which method ?
-
-(A) document &nbsp;&nbsp;&nbsp; (B) window &nbsp;&nbsp;&nbsp; (C) frame &nbsp;&nbsp;&nbsp; (D) method
+* (A) To display a virtual alert box
+* (B) To display output on console
+* (C) To evaluate the expression
+* (D) Both (A) and (C)
 
 ---
 
-**Q8.**
-**हिंदी:** आप जावास्क्रिप्ट में निम्न में से किस तरीके से एक SCRIPT टैग डाल सकते हैं ?
+### Q5. Document Object Model (DOM)
 
-**English:** In which of the following way you can insert a SCRIPT tag in JavaScript ?
+**Hindi:**
+डॉक्यूमेंट ऑब्जेक्ट मॉडल प्रतिनिधित्व करता है:
 
-(A) दो BODY टैग के बीच (Between two BODY tags) &nbsp;&nbsp;&nbsp; (B) दो HEAD टैग के बीच (Between two HEAD tags) &nbsp;&nbsp;&nbsp; (C) HEAD सेक्शन में बाहरी फाइल के लिंक के रूप में (In the HEAD section as a link to an external file) &nbsp;&nbsp;&nbsp; (D) उपरोक्त सभी (All of the above)
+**English:**
+Document Object Model represents:
 
----
-
-**Q9.**
-**हिंदी:** जावास्क्रिप्ट में निम्नलिखित में से कौन सा वेरिएबल्स का सही सिंटेक्स है :
-
-**English:** Which of the following is the correct syntax of variables in javascript ?
-
-(A) 2number &nbsp;&nbsp;&nbsp; (B) my phone number &nbsp;&nbsp;&nbsp; (C) my_phone_number &nbsp;&nbsp;&nbsp; (D) इनमें से कोई नहीं (None of these)
+* (A) Whole HTML Document
+* (B) Only `<title>` element
+* (C) `<body>...</body>` element
+* (D) None of the above
 
 ---
 
-**Q10.**
-**हिंदी:** प्रोग्राम का आउटपुट दें :
+### Q6. Empty Statement
 
-**English:** Give the output of the program :
+**Hindi:**
+एक खाली स्टेटमेंट मिलने पर इंटरप्रेटर करेगा।
+
+**English:**
+On encountering an empty statement the interpreter will:
+
+* (A) Encounter an error
+* (B) Ignore the statement
+* (C) Throw exception
+* (D) None of these
+
+---
+
+### Q7. Confirm() Method
+
+**Hindi:**
+जावास्क्रिप्ट में Confirm() method किस से संबंधित है?
+
+**English:**
+Confirm() method in JavaScript belongs to:
+
+* (A) document
+* (B) window
+* (C) frame
+* (D) method
+
+---
+
+### Q8. SCRIPT Tag
+
+**Hindi:**
+आप जावास्क्रिप्ट में निम्न में से किस तरीके से एक SCRIPT टैग डाल सकते हैं?
+
+**English:**
+In which of the following ways can you insert a SCRIPT tag in JavaScript?
+
+* (A) Between BODY tags
+* (B) Between HEAD tags
+* (C) As an external file link in HEAD section
+* (D) All of the above
+
+---
+
+### Q9. Variable Naming
+
+**Hindi:**
+जावास्क्रिप्ट में निम्नलिखित में से कौन सा वेरिएबल्स का सही सिंटेक्स है?
+
+**English:**
+Which of the following is the correct syntax of variables in JavaScript?
+
+* (A) 2number
+* (B) my phone number
+* (C) my_phone_number
+* (D) None of these
+
+---
+
+### Q10. Program Output
+
+**Hindi:**
+निम्न प्रोग्राम का आउटपुट बताइए:
 
 ```html
-<html> <body> <script> 
-var number = 50; //global variable 
-function a(){ alert(number); } 
-function b(){ alert(number); } 
-a(); 
-</script> </body> </html>
+<html>
+<body>
+<script>
+var number=50;
+function a(){
+    alert(number);
+}
+function b(){
+    alert(number);
+}
+a();
+</script>
+</body>
+</html>
+```
+
+**English:**
+What will be the output of the following program?
+
+* (A) 50
+* (B) Error
+* (C) Number
+* (D) None of the above
+
+---
+
+### Q11. Arrays in JavaScript
+
+**Hindi:**
+निम्नलिखित में से कौन सा कथन JavaScript Arrays को परिभाषित करता है?
+
+**English:**
+Which of the following statements define Arrays in JavaScript?
+
+* (A) It is an ordered list of values
+* (B) It is an ordered list of objects
+* (C) It is an ordered list of strings
+* (D) It is an ordered list of functions
+
+---
+
+### Q12. Output of Code
+
+**Hindi:**
+निम्न JavaScript कोड का आउटपुट क्या होगा?
+
+```html
+<script>
+var a;
+document.getElementById("demo").innerHTML = a+1;
+</script>
+```
+
+**English:**
+What will be the output of the following JavaScript code?
+
+* (A) 0
+* (B) undefined
+* (C) 1
+* (D) NaN
+
+---
+
+### Q13. Error Handling
+
+**Hindi:**
+निम्नलिखित में से किसे त्रुटि नहीं माना जाता है?
+
+**English:**
+Which one of the following is not considered as an error?
+
+* (A) Division by zero
+* (B) Missing bracket
+* (C) Syntax error
+* (D) Missing semicolon
+
+---
+
+### Q14. DOM Paragraph Text Update
+
+**Hindi:**
+यदि params एक पैराग्राफ का DOM ऑब्जेक्ट है, तो टेक्स्ट बदलने के लिए सही सिंटैक्स कौन सा है?
+
+**English:**
+If params is a DOM object for a paragraph, which syntax is correct to change the text?
+
+* (A) params.value = "Updated Text"
+* (B) params.content = "Updated Text"
+* (C) params.nodeValue = "Updated Text"
+* (D) params.firstChild.nodeValue = "Updated Text"
+
+---
+
+### Q15. External JavaScript File
+
+**Hindi:**
+वर्तमान HTML दस्तावेज़ में बाहरी JavaScript फाइल को कॉल करने के लिए सही सिंटैक्स कौन सा है?
+
+**English:**
+Which is the correct syntax to call an external JavaScript file in the current HTML document?
+
+* (A) `<script src="test.js"></script>`
+* (B) `<script href="test.js"></script>`
+* (C) `<import src="test.js"></import>`
+* (D) `<script link="test.js"></script>`
+
+---
+
+### Q16. var vs let
+
+**Hindi:**
+var और let कीवर्ड के बीच सही अंतर कौन सा है?
+
+**English:**
+Which statement specifies the correct difference between var and let?
+
+* (A) var defines a variable while let defines a constant
+* (B) No major difference
+* (C) var can change, let cannot
+* (D) var is function scoped, let is block scoped
+
+---
+
+### Q17. Mouse Event
+
+**Hindi:**
+निम्नलिखित में से कौन सा Mouse Event नहीं है?
+
+**English:**
+Which of the following is not a mouse event?
+
+* (A) onclick
+* (B) onmousescroller
+* (C) onmouseover
+* (D) onmousemove
+
+---
+
+### Q18. document.write()
+
+**Hindi:**
+JavaScript में "Sky is blue" लिखने का सही सिंटैक्स क्या है?
+
+**English:**
+What is the correct syntax to write "Sky is blue" in JavaScript?
+
+* (A) jscript.write("Sky is blue")
+* (B) document.write("Sky is blue")
+* (C) print("Sky is blue")
+* (D) jscript.print("Sky is blue")
+
+## JavaScript Questions (Continued)
+
+### Q19. Output of JavaScript Code
+
+**Hindi:**
+निम्नलिखित JavaScript कोड का आउटपुट क्या होगा?
+
+```html
+<p id="demo"></p>
+
+<script>
+var js = 10;
+js *= 5;
+document.getElementById("demo").innerHTML = js;
+</script>
+```
+
+**English:**
+What will be the output of the following JavaScript code?
+
+* (A) 10
+* (B) 15
+* (C) 5
+* (D) 50
+
+---
+
+### Q20. Purpose of JavaScript
+
+**Hindi:**
+निम्नलिखित में से किस उद्देश्य के लिए JavaScript डिज़ाइन की गई है?
+
+**English:**
+For which of the following purposes JavaScript is designed?
+
+* (A) To style HTML pages
+* (B) To perform server-side scripting operations
+* (C) To execute database queries on server
+* (D) To add interactivity to HTML pages
+
+---
+
+### Q21. Efficient Code
+
+**Hindi:**
+निम्नलिखित में से कौन सा कोड सबसे कार्यक्षम है?
+
+**Code 1**
+
+```javascript
+for(var number=10; number>=1; number--) {
+    document.writeln(number);
+}
+```
+
+**Code 2**
+
+```javascript
+var number=10;
+
+while(number>=1) {
+    document.writeln(number);
+    number++;
+}
+```
+
+**English:**
+Which of the following code is most efficient?
+
+* (A) Code 1
+* (B) Code 2
+* (C) Both Code 1 and Code 2
+* (D) Cannot compare
+
+---
+
+### Q22. String and Number Addition
+
+**Hindi:**
+यदि हम निम्नलिखित दो वेरिएबल्स को जोड़ते हैं तो किस प्रकार का मान प्रिंट होगा?
+
+```javascript
+var a = "10";
+var b = 50;
+```
+
+**English:**
+What type of value gets printed if we add the following variables?
+
+* (A) Long
+* (B) Text
+* (C) Integer
+* (D) Number
+
+---
+
+### Q23. JavaScript Can Change
+
+**Hindi:**
+JavaScript ________ को बदल सकता है।
+
+**English:**
+JavaScript can change:
+
+* (A) HTML Content
+* (B) HTML Attribute Values
+* (C) HTML Styles
+* (D) All of the above
+
+---
+
+### Q24. Role of JavaScript
+
+**Hindi:**
+वेब डिज़ाइन में JavaScript की क्या भूमिका है?
+
+**English:**
+What is the role of JavaScript in web design?
+
+* (A) Define content of webpages
+* (B) Specify layout of webpages
+* (C) Program behavior of webpages
+* (D) None of the above
+
+---
+
+### Q25. Equality Operator
+
+**Hindi:**
+किस comparison operator का उपयोग type और content दोनों की समानता जांचने के लिए किया जाता है?
+
+**English:**
+Which comparison operator is used to find equality of type as well as content?
+
+* (A) ==
+* (B) ===
+* (C) ====
+* (D) None of the above
+
+---
+
+### Q26. Variable Declaration
+
+**Hindi:**
+JavaScript में वेरिएबल को ___________ का प्रयोग करके घोषित नहीं किया जा सकता।
+
+**English:**
+Variables in JavaScript cannot be declared using:
+
+* (A) var
+* (B) let
+* (C) nothing
+* (D) set
+
+---
+
+### Q27. Older Browser Support
+
+**Hindi:**
+पुराने ब्राउज़र में JavaScript कोड चलाने के लिए किस keyword का उपयोग आवश्यक है?
+
+**English:**
+Which keyword is a must to use when JavaScript code is to run in older browsers?
+
+* (A) var
+* (B) let
+* (C) const
+* (D) None of the above
+
+---
+
+### Q28. else if Statement
+
+**Hindi:**
+पहली condition गलत होने पर नई condition निर्दिष्ट करने के लिए किसका उपयोग किया जाता है?
+
+**English:**
+Which statement is used to specify a new condition if the first condition is false?
+
+* (A) if
+* (B) else
+* (C) else if
+* (D) None of the above
+
+---
+
+### Q29. Exponential Operator
+
+**Hindi:**
+JavaScript में exponential operator कौन सा है?
+
+**English:**
+Which is the exponential operator in JavaScript?
+
+* (A) ^
+* (B) %
+* (C) **
+* (D) None of the above
+
+---
+
+### Q30. Switch Statement
+
+**Hindi:**
+Switch block से बाहर आने के लिए किस statement का प्रयोग किया जाता है?
+
+**English:**
+Which statement is used to come out of a switch block?
+
+* (A) exit
+* (B) break
+* (C) default
+* (D) out
+
+---
+
+### Q31. Different Actions Based on Conditions
+
+**Hindi:**
+विभिन्न स्थितियों के आधार पर विभिन्न क्रियाएं करने के लिए किस statement का उपयोग किया जाता है?
+
+**English:**
+Which JavaScript statement is used to perform different actions based on different conditions?
+
+* (A) if
+* (B) for
+* (C) while
+* (D) switch
+
+---
+
+### Q32. Datatype Operator
+
+**Hindi:**
+JavaScript में किसी variable का datatype प्राप्त करने के लिए किस operator का उपयोग किया जाता है?
+
+**English:**
+Which operator is used to get datatype of a variable in JavaScript?
+
+* (A) instanceof
+* (B) gettype
+* (C) typeof
+* (D) None of the above
+
+---
+
+### Q33. Event Handlers
+
+**Hindi:**
+यूजर इनपुट, यूजर एक्शन और ब्राउज़र एक्शन की पहचान करने के लिए किसका उपयोग किया जाता है?
+
+**English:**
+What is used to identify user input, user action and browser actions?
+
+* (A) Input Handler
+* (B) Event Handler
+* (C) Document Handler
+* (D) Action Handler
+
+---
+
+### Q34. Accessing Elements
+
+**Hindi:**
+JavaScript में किसी element को ___________ का उपयोग करके access किया जा सकता है।
+
+**English:**
+An element can be accessed in JavaScript using:
+
+* (A) getElementsByName
+* (B) getElementsById
+* (C) getElementsByClassName
+* (D) All of the above
+
+---
+
+# AngularJS Questions
+
+### Q35. AngularJS Module Creation
+
+**Hindi:**
+AngularJS में निम्न का उपयोग करके एक module बनाया जा सकता है।
+
+**English:**
+A module in AngularJS can be created using:
+
+* (A) angularjs.module
+* (B) module.angular
+* (C) angular.modules
+* (D) angular.module
+
+---
+
+### Q36. AngularJS Developer
+
+**Hindi:**
+AngularJS ___________ द्वारा विकसित और ___________ का अनुसरण करता है।
+
+**English:**
+AngularJS developed by ___________ and follows ___________.
+
+* (A) Misko Hevery, Model View Controller
+* (B) Elon Musk, Model View Data
+* (C) Bill Gates, Spiral Model
+* (D) Amazon, Model View System
+
+### Q37. AngularJS Directives
+
+**Hindi:**
+एंगुलरजेएस में निम्नलिखित में से कौन से निर्देश उपयोग किए जाते हैं?
+
+**English:**
+Which of the following directives are used in AngularJS?
+
+* (A) ng-app
+* (B) nc-init
+* (C) Both (A) and (B)
+* (D) None of the above
+
+---
+
+### Q38. ng-model Directive
+
+**Hindi:**
+AngularJS में ng-model निर्देश क्या प्रदान करता है?
+
+**English:**
+The ng-model directive in AngularJS provides:
+
+* (A) Type validation for application data
+* (B) Status for application data
+* (C) CSS classes for HTML elements
+* (D) All of the above
+
+---
+
+### Q39. AngularJS Filter Symbol
+
+**Hindi:**
+AngularJS में filter के लिए कौन सा symbol उपयोग किया जाता है?
+
+**English:**
+Which symbol is used for filters in AngularJS?
+
+* (A) ||
+* (B) |
+* (C) ^^
+* (D) &&
+
+---
+
+### Q40. AngularJS Expressions
+
+**Hindi:**
+AngularJS में expressions किस प्रकार लिखे जा सकते हैं?
+
+**English:**
+Expressions in AngularJS can be written as:
+
+* (A) {{expression}}
+* (B) ng-bind="expression"
+* (C) Both (A) and (B)
+* (D) None of the above
+
+---
+
+### Q41. Creating a Directive
+
+**Hindi:**
+AngularJS में नया directive बनाने के लिए किसका उपयोग किया जाता है?
+
+**English:**
+A new directive in AngularJS is created using:
+
+* (A) .directive
+* (B) .directives
+* (C) function.directive
+* (D) angular.directives
+
+---
+
+### Q42. AngularJS Syntax
+
+**Hindi:**
+AngularJS का सही syntax कौन सा है?
+
+**English:**
+Which of the following is the correct AngularJS syntax?
+
+* (A) `<div ng-app=""> ... </div>`
+* (B) `<div nk-app=""> ... </div>`
+* (C) `<div nc-init=""> ... </div>`
+* (D) None of the above
+
+---
+
+### Q43. Angular Module Syntax
+
+**Hindi:**
+Angular Module के लिए सही syntax कौन सा है?
+
+**English:**
+Which is the correct syntax for Angular Module?
+
+* (A) `var app = angular.module("app_name", []);`
+* (B) `var app = angular.modules("app_name");`
+* (C) `var app = angular.module();`
+* (D) `var app = new module();`
+
+---
+
+### Q44. AngularJS Expressions
+
+**Hindi:**
+AngularJS Expressions के बारे में निम्नलिखित में से कौन सही है?
+
+**English:**
+Which of the following is true about AngularJS expressions?
+
+* (A) Expressions behave like ng-bind directive
+* (B) Expressions bind application data to HTML
+* (C) Expressions are written inside {{expression}}
+* (D) All of these
+
+---
+
+### Q45. Printing UserName
+
+**Hindi:**
+नीचे दिए गए code में UserName का मान कैसे print करेंगे?
+
+```html
+<div ng-app="" ng-init="firstName='John'">
+    <p>Input something in the input box:</p>
+    <p>Name: <input type="text" ng-model="UserName"></p>
+    <p>You wrote: ________ </p>
+</div>
+```
+
+**English:**
+How will you print the value of UserName?
+
+* (A) UserName
+* (B) {{UserName}}
+* (C) {UserName}
+* (D) {_UserName}
+
+---
+
+### Q46. Form Directive
+
+**Hindi:**
+निम्न में से कौन सा directive form का उपयोग करने की अनुमति देता है?
+
+**English:**
+Which directive allows one to use a form?
+
+* (A) ng-app
+* (B) ng-form
+* (C) ng-controller
+* (D) ng-bind
+
+---
+
+### Q47. Correct Expression
+
+**Hindi:**
+निम्नलिखित में से कौन सा expression सही है?
+
+**English:**
+Which of the following expressions is correct?
+
+* (A) { expression }
+* (B) [{ expression }]
+* (C) _expression
+* (D) {{ expression }}
+
+---
+
+### Q48. AngularJS Framework
+
+**Hindi:**
+AngularJS एक ________ है।
+
+**English:**
+AngularJS is a ________.
+
+* (A) HTML Framework
+* (B) .NET Framework
+* (C) JavaScript Framework
+* (D) Oracle Framework
+
+---
+
+### Q49. AngularJS Module
+
+**Hindi:**
+AngularJS में Module क्या है?
+
+**English:**
+What is a module in AngularJS?
+
+* (A) Expression
+* (B) Application
+* (C) Element
+* (D) None of the above
+
+---
+
+### Q50. Starting AngularJS Application
+
+**Hindi:**
+AngularJS Application को प्रारंभ करने के लिए किस directive का उपयोग किया जाता है?
+
+**English:**
+Which directive is used to start an AngularJS application?
+
+* (A) ng-repeat
+* (B) ng-init
+* (C) ng-app
+* (D) ng-model
+
+---
+
+### Q51. Directive Prefix
+
+**Hindi:**
+निम्नलिखित में से किसका प्रयोग directives के prefix के रूप में किया जा सकता है?
+
+**English:**
+Which of the following can be used as a prefix for directives?
+
+* (A) data
+* (B) ng-
+* (C) Both (A) and (B)
+* (D) None of the above
+
+---
+
+### Q52. Data Binding Directive
+
+**Hindi:**
+________ HTML controls के values को application data से bind करता है।
+
+**English:**
+________ binds the value of HTML controls to application data.
+
+* (A) ng-app
+* (B) ng-init
+* (C) ng-model
+* (D) ng-controller
+
+---
+
+### Q53. Invalid Statement About AngularJS Expressions
+
+**Hindi:**
+AngularJS Expressions के बारे में अमान्य कथन की पहचान करें।
+
+**English:**
+Identify the invalid statement about AngularJS Expressions.
+
+* (A) Written inside double braces {{expression}}
+* (B) Written inside a directive ng-bind="expression"
+* (C) Returns result exactly where expression is written
+* (D) AngularJS expressions are different from JavaScript expressions
+
+---
+
+### Q54. ng-repeat Directive
+
+**Hindi:**
+AngularJS में ng-repeat directive के बारे में क्या सही नहीं है?
+
+**English:**
+What is NOT true about ng-repeat directive in AngularJS?
+
+* (A) Repeats an HTML element
+* (B) Clones HTML elements once for each item in a collection
+* (C) Used on an array of objects
+* (D) Defines initial values for an AngularJS application
+
+# JavaScript & AngularJS Question Bank – Answer Key
+
+
+```text
+1-C   2-B   3-A   4-A   5-A
+6-B   7-B   8-D   9-C   10-A
+11-A  12-D  13-A  14-D  15-A
+16-D  17-B  18-B  19-D  20-D
+21-A  22-B  23-D  24-C  25-B
+26-D  27-A  28-C  29-C  30-B
+31-D  32-C  33-B  34-D
+
+35-D  36-A  37-A  38-D  39-B
+40-C  41-A  42-A  43-A  44-D
+45-B  46-B  47-D  48-C  49-B
+50-C  51-C  52-C  53-D  54-D
+```
+
+---
