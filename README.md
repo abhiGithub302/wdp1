@@ -1518,7 +1518,7 @@ Which keyword is used to declare a constant variable in JavaScript?
 * (C) const
 * (D) static
 
-**Answer:** (C) const
+
 
 ---
 
@@ -1535,7 +1535,7 @@ Which of the following is a valid JavaScript data type?
 * (C) boolean
 * (D) decimal
 
-**Answer:** (C) boolean
+
 
 ---
 
@@ -1556,7 +1556,7 @@ What will be the output?
 * (C) object
 * (D) char
 
-**Answer:** (B) string
+
 
 ---
 
@@ -1573,7 +1573,7 @@ Which operator is used for assignment?
 * (C) =
 * (D) !=
 
-**Answer:** (C) =
+
 
 ---
 
@@ -1590,7 +1590,7 @@ Which method displays output in browser console?
 * (C) console.log()
 * (D) print()
 
-**Answer:** (C) console.log()
+
 
 ---
 
@@ -1607,7 +1607,7 @@ Which loop executes at least once?
 * (C) do...while
 * (D) foreach
 
-**Answer:** (C) do...while
+
 
 ---
 
@@ -1624,7 +1624,7 @@ Which symbol is used for single-line comments?
 * (C) /*
 * (D) #
 
-**Answer:** (B) //
+
 
 ---
 
@@ -1641,7 +1641,7 @@ JavaScript is a:
 * (C) Database
 * (D) Operating System
 
-**Answer:** (B) Programming Language
+
 
 ---
 
@@ -1658,7 +1658,7 @@ Which function converts string to integer?
 * (C) parseFloat()
 * (D) Integer()
 
-**Answer:** (A) parseInt()
+
 
 ---
 
@@ -1675,7 +1675,7 @@ Which object represents the current webpage?
 * (C) document
 * (D) history
 
-**Answer:** (C) document
+
 
 ---
 
@@ -1692,7 +1692,7 @@ Which event occurs when user clicks an element?
 * (C) onclick
 * (D) onsubmit
 
-**Answer:** (C) onclick
+
 
 ---
 
@@ -1715,7 +1715,7 @@ What is the output?
 * (C) error
 * (D) undefined
 
-**Answer:** (A) true
+
 
 ---
 
@@ -1732,7 +1732,7 @@ Which method removes last element from an array?
 * (C) push()
 * (D) delete()
 
-**Answer:** (B) pop()
+
 
 ---
 
@@ -1749,7 +1749,7 @@ Which method adds element at end of array?
 * (C) shift()
 * (D) splice()
 
-**Answer:** (A) push()
+
 
 ---
 
@@ -1770,7 +1770,7 @@ What will be the output?
 * (C) Error
 * (D) 10
 
-**Answer:** (B) 105
+
 
 ---
 
@@ -1787,7 +1787,7 @@ Which keyword is used to define a function?
 * (C) function
 * (D) func
 
-**Answer:** (C) function
+
 
 ---
 
@@ -1804,7 +1804,7 @@ Which statement is used to stop loop execution?
 * (C) break
 * (D) return
 
-**Answer:** (C) break
+
 
 ---
 
@@ -1821,7 +1821,7 @@ Which method is used to select element by ID?
 * (C) getId()
 * (D) getElements()
 
-**Answer:** (A) getElementById()
+
 
 ---
 
@@ -1838,7 +1838,7 @@ What is the result of `typeof null`?
 * (C) undefined
 * (D) string
 
-**Answer:** (B) object
+
 
 ---
 
@@ -1855,7 +1855,7 @@ Which method converts JSON string into object?
 * (C) parseJSON()
 * (D) objectJSON()
 
-**Answer:** (A) JSON.parse()
+
 
 ---
 
@@ -1872,7 +1872,7 @@ Which method converts object into JSON string?
 * (C) JSON.stringify()
 * (D) stringify()
 
-**Answer:** (C) JSON.stringify()
+
 
 ---
 
@@ -1889,7 +1889,7 @@ Which operator checks both value and type?
 * (C) ===
 * (D) !=
 
-**Answer:** (C) ===
+
 
 ---
 
@@ -1906,7 +1906,7 @@ Which array method joins elements into string?
 * (C) concat()
 * (D) merge()
 
-**Answer:** (B) join()
+
 
 ---
 
@@ -1923,7 +1923,7 @@ Which keyword creates block-scoped variable?
 * (C) global
 * (D) static
 
-**Answer:** (B) let
+
 
 ---
 
@@ -1940,7 +1940,7 @@ Which method displays popup with OK and Cancel buttons?
 * (C) confirm()
 * (D) popup()
 
-**Answer:** (C) confirm()
+
 
 ### Q26. Navigator Object
 
@@ -1955,7 +1955,7 @@ Which object contains browser information?
 * (C) screen
 * (D) document
 
-**Answer:** (A) navigator
+
 
 ---
 
@@ -1980,7 +1980,7 @@ Boolean(1)
 * (C) 1
 * (D) Error
 
-**Answer:** (B) true
+
 
 ---
 
@@ -1997,7 +1997,7 @@ Which event occurs when page finishes loading?
 * (C) onchange
 * (D) onsubmit
 
-**Answer:** (B) onload
+
 
 ---
 
@@ -2014,7 +2014,7 @@ Which method removes the first array element?
 * (C) splice()
 * (D) push()
 
-**Answer:** (B) shift()
+
 
 ---
 
@@ -2031,7 +2031,7 @@ JavaScript code can be written inside:
 * (C) `<js>`
 * (D) `<code>`
 
-**Answer:** (A) `<script>`
+
 
 ---
 
@@ -2050,7 +2050,7 @@ AngularJS is maintained by:
 * (C) Microsoft
 * (D) Oracle
 
-**Answer:** (B) Google
+
 
 ---
 
@@ -2067,7 +2067,7 @@ Which directive initializes AngularJS application?
 * (C) ng-app
 * (D) ng-bind
 
-**Answer:** (C) ng-app
+
 
 ---
 
@@ -2084,7 +2084,7 @@ Which directive binds data to HTML controls?
 * (C) ng-repeat
 * (D) ng-init
 
-**Answer:** (A) ng-model
+
 
 ---
 
@@ -2101,7 +2101,7 @@ Which directive repeats HTML elements?
 * (C) ng-bind
 * (D) ng-app
 
-**Answer:** (B) ng-repeat
+
 
 ---
 
@@ -2118,7 +2118,7 @@ AngularJS expressions are written inside:
 * (C) [[ ]]
 * (D) << >>
 
-**Answer:** (B) {{ }}
+
 
 ---
 
@@ -2135,7 +2135,7 @@ Which directive initializes application data?
 * (C) ng-repeat
 * (D) ng-view
 
-**Answer:** (A) ng-init
+
 
 ---
 
@@ -2152,7 +2152,7 @@ Which filter converts text to uppercase?
 * (C) capital
 * (D) textUpper
 
-**Answer:** (A) uppercase
+
 
 ---
 
@@ -2169,7 +2169,7 @@ Which directive binds HTML content?
 * (C) ng-repeat
 * (D) ng-form
 
-**Answer:** (B) ng-bind
+
 
 ---
 
@@ -2186,7 +2186,7 @@ AngularJS follows:
 * (C) Spiral
 * (D) RAD
 
-**Answer:** (A) MVC
+
 
 ---
 
@@ -2203,7 +2203,7 @@ Which service is used for HTTP requests?
 * (C) $http
 * (D) $window
 
-**Answer:** (C) $http
+
 
 ---
 
@@ -2220,7 +2220,7 @@ Which directive is used for forms?
 * (C) ng-view
 * (D) ng-switch
 
-**Answer:** (A) ng-form
+
 
 ---
 
@@ -2237,7 +2237,7 @@ Which symbol is used for filters?
 * (C) &
 * (D) %
 
-**Answer:** (A) |
+
 
 ---
 
@@ -2254,7 +2254,7 @@ Which object connects controller and view?
 * (C) $route
 * (D) $window
 
-**Answer:** (A) $scope
+
 
 ---
 
@@ -2271,7 +2271,7 @@ Which directive shows/hides elements?
 * (C) ng-model
 * (D) ng-bind
 
-**Answer:** (A) ng-show
+
 
 ---
 
@@ -2288,7 +2288,7 @@ Which method is used to create AngularJS module?
 * (C) module.create()
 * (D) ng-module()
 
-**Answer:** (B) angular.module()
+
 
 ---
 
@@ -2305,7 +2305,7 @@ Which method is used to define a controller?
 * (C) app.module()
 * (D) ng-controller()
 
-**Answer:** (B) app.controller()
+
 
 ---
 
@@ -2322,7 +2322,7 @@ Which filter converts text to lowercase?
 * (C) lowercase
 * (D) number
 
-**Answer:** (C) lowercase
+
 
 ---
 
@@ -2339,7 +2339,7 @@ Which is a key feature of AngularJS?
 * (C) Database Creation
 * (D) Networking
 
-**Answer:** (B) Two-Way Data Binding
+
 
 ---
 
@@ -2356,7 +2356,7 @@ Which directive attaches controller to HTML element?
 * (C) ng-init
 * (D) ng-bind
 
-**Answer:** (A) ng-controller
+
 
 ---
 
@@ -2373,7 +2373,7 @@ Which filter is used to display currency values?
 * (C) currency
 * (D) date
 
-**Answer:** (C) currency
+
 
 ---
 
