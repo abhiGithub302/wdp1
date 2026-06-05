@@ -599,9 +599,113 @@ Displays output in browser console.
 console.log("Hello");
 ```
 
+# 📚 JavaScript & AngularJS Practice Questions (54 Unique Questions)
+
+> This document contains **54 unique questions** (34 JavaScript + 20 AngularJS) compiled from multiple question papers. Repetitive questions have been removed.
+
 ---
 
+## 📌 Table of Contents
+- [JavaScript Questions (Q1-Q34)](#javascript-questions-q1-q34)
+- [AngularJS Questions (Q35-Q54)](#angularjs-questions-q35-q54)
+- [Answer Key (All Answers)](#answer-key-all-answers)
 
+---
 
-```
-```
+# JavaScript Questions (Q1-Q34)
+
+---
+
+**Q1.** 
+**हिंदी:** अगर आपको लगता है कि वेरिएबल का मान बदल सकता है तो कौन सा कीवर्ड इस्तेमाल किया जाता है ?
+
+**English:** If you think the value of the variable can change then which keyword is used ?
+
+(A) Var &nbsp;&nbsp;&nbsp; (B) Const &nbsp;&nbsp;&nbsp; (C) Let &nbsp;&nbsp;&nbsp; (D) nothing
+
+---
+
+**Q2.**
+**हिंदी:** निम्नलिखित में से किस प्रकार का वेरिएबल केवल एक फंक्शन के भीतर दिखाई देता है जहां इसे परिभाषित किया गया है ?
+
+**English:** Which of the following type of variable is visible only within a function where it is defined ?
+
+(A) ग्लोबल वेरिएबल (Global variable) &nbsp;&nbsp;&nbsp; (B) लोकल वेरिएबल (Local variable) &nbsp;&nbsp;&nbsp; (C) दोनों (A) और (B) &nbsp;&nbsp;&nbsp; (D) उपरोक्त में से कोई नहीं (None of the above)
+
+---
+
+**Q3.**
+**हिंदी:** "This" एक ___________ है ।
+
+**English:** "This" is a ___________ .
+
+(A) कीवर्ड (Keyword) &nbsp;&nbsp;&nbsp; (B) फंक्शन (Function) &nbsp;&nbsp;&nbsp; (C) Declaration Statement &nbsp;&nbsp;&nbsp; (D) डेटा टाइप (Data Type)
+
+---
+
+**Q4.**
+**हिंदी:** जावास्क्रिप्ट में अलर्ट () फंक्शन का उपयोग किया जाता है :
+
+**English:** The alert() function in JavaScript is used for :
+
+(A) वर्चुअल अलर्ट बॉक्स प्रदर्शित करने के लिए (To display a virtual alert box) &nbsp;&nbsp;&nbsp; (B) कंसोल पर आउटपुट प्रदर्शित करने के लिए (To display output on console) &nbsp;&nbsp;&nbsp; (C) अभिव्यक्ति का मूल्यांकन करने के लिए (To evaluate the expression) &nbsp;&nbsp;&nbsp; (D) (A) और (C) दोनों (Both (A) and (C))
+
+---
+
+**Q5.**
+**हिंदी:** डॉक्यूमेंट ऑब्जेक्ट मॉडल प्रतिनिधित्व करता है :
+
+**English:** Document Object Model represents :
+
+(A) Whole HTML Document &nbsp;&nbsp;&nbsp; (B) only `<title>` element &nbsp;&nbsp;&nbsp; (C) `<body>...</body>` element &nbsp;&nbsp;&nbsp; (D) उपरोक्त में से कोई नहीं (None of the above)
+
+---
+
+**Q6.**
+**हिंदी:** एक खाली स्टेटमेंट मिलने पर इंटरप्रेटर करेगा ।
+
+**English:** On encountering an empty statement the interpreter will do :
+
+(A) एक एरर का सामना करेगा (Encounters an error) &nbsp;&nbsp;&nbsp; (B) स्टेटमेंट्स को अनदेखा करेगा (Ignores the statements) &nbsp;&nbsp;&nbsp; (C) exception थ्रो करेगा (Throw exception) &nbsp;&nbsp;&nbsp; (D) इनमें से कोई नहीं (None of these)
+
+---
+
+**Q7.**
+**हिंदी:** जावास्क्रिप्ट में Confirm() method किस से संबंधित है ?
+
+**English:** Confirm() method in JavaScript belongs to which method ?
+
+(A) document &nbsp;&nbsp;&nbsp; (B) window &nbsp;&nbsp;&nbsp; (C) frame &nbsp;&nbsp;&nbsp; (D) method
+
+---
+
+**Q8.**
+**हिंदी:** आप जावास्क्रिप्ट में निम्न में से किस तरीके से एक SCRIPT टैग डाल सकते हैं ?
+
+**English:** In which of the following way you can insert a SCRIPT tag in JavaScript ?
+
+(A) दो BODY टैग के बीच (Between two BODY tags) &nbsp;&nbsp;&nbsp; (B) दो HEAD टैग के बीच (Between two HEAD tags) &nbsp;&nbsp;&nbsp; (C) HEAD सेक्शन में बाहरी फाइल के लिंक के रूप में (In the HEAD section as a link to an external file) &nbsp;&nbsp;&nbsp; (D) उपरोक्त सभी (All of the above)
+
+---
+
+**Q9.**
+**हिंदी:** जावास्क्रिप्ट में निम्नलिखित में से कौन सा वेरिएबल्स का सही सिंटेक्स है :
+
+**English:** Which of the following is the correct syntax of variables in javascript ?
+
+(A) 2number &nbsp;&nbsp;&nbsp; (B) my phone number &nbsp;&nbsp;&nbsp; (C) my_phone_number &nbsp;&nbsp;&nbsp; (D) इनमें से कोई नहीं (None of these)
+
+---
+
+**Q10.**
+**हिंदी:** प्रोग्राम का आउटपुट दें :
+
+**English:** Give the output of the program :
+
+```html
+<html> <body> <script> 
+var number = 50; //global variable 
+function a(){ alert(number); } 
+function b(){ alert(number); } 
+a(); 
+</script> </body> </html>

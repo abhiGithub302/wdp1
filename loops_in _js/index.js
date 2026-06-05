@@ -17,11 +17,28 @@
 //      code
 // }
 
-for(let i = 1; i <= 10; i++)
-{
-    // console.log(i);
-    document.write(i + "<br>");
-}
+// for(let i = 1; i <= 10; i++)
+// {
+//     // console.log(i);
+//     if(i==4)
+//         break
+//     else
+//     document.write(i + "<br>");
+//     // console.log(i)
+// }
+
+// for(let i = 1; i <= 10; i++)
+// {
+//     // console.log(i);
+//     if(i==4)
+//         continue;
+//     else
+//     document.write(i + "<br>");
+//     // console.log(i)
+// }
+
+
+
 
 /*
 Explanation:
@@ -50,15 +67,15 @@ Output:
 
 // Used when execution depends on a condition.
 
-let i = 1;
+// let i = 1;
 
-while(i <= 5)
-{
-    // console.log(i);
-    document.write(i + "<br>");
+// while(i <= 5)
+// {
+//     // console.log(i);
+//     document.write(i + "<br>");
 
-    i++;
-}
+//     i++;
+// }
 
 /*
 Explanation:
@@ -122,16 +139,16 @@ Loop stops.
 
 // Executes at least one time.
 
-let j = 1;
+// let j = 1;
 
-do
-{
-    // console.log(j);
-    document.write(j + "<br>");
+// do
+// {
+//     // console.log(j);
+//     document.write(j + "<br>");
 
-    j++;
-}
-while(j <= 5);
+//     j++;
+// }
+// while(j <= 5);
 
 /*
 Output:
@@ -174,11 +191,11 @@ Do-while always executes at least once.
 // 5. REVERSE COUNTING USING FOR LOOP
 // ==========================================================
 
-for(let k = 5; k > 0; k--)
-{
-    // console.log(k);
-    document.write(k + "<br>");
-}
+// for(let k = 5; k > 0; k--)
+// {
+//     // console.log(k);
+//     document.write(k + "<br>");
+// }
 
 /*
 Output:
@@ -196,15 +213,15 @@ Output:
 
 // break immediately exits the loop
 
-for(let m = 1; m <= 6; m++)
-{
-    if(m == 4)
-    {
-        break;
-    }
+// for(let m = 1; m <= 6; m++)
+// {
+//     if(m == 4)
+//     {
+//         break;
+//     }
 
-    document.write(m + "<br>");
-}
+//     document.write(m + "<br>");
+// }
 
 /*
 Output:
@@ -222,15 +239,15 @@ Loop stops at 4
 
 // continue skips current iteration
 
-for(let n = 1; n <= 4; n++)
-{
-    if(n == 3)
-    {
-        continue;
-    }
+// for(let n = 1; n <= 4; n++)
+// {
+//     if(n == 3)
+//     {
+//         continue;
+//     }
 
-    document.write(n + "<br>");
-}
+//     document.write(n + "<br>");
+// }
 
 /*
 Output:
@@ -246,20 +263,20 @@ Output:
 // 8. CONTINUE IN WHILE LOOP
 // ==========================================================
 
-let p = 1;
+// let p = 1;
 
-while(p < 5)
-{
-    if(p == 3)
-    {
-        p++;
-        continue;
-    }
+// while(p < 5)
+// {
+//     if(p == 3)
+//     {
+//         p++;
+//         continue;
+//     }
 
-    document.write(p + "<br>");
+//     document.write(p + "<br>");
 
-    p++;
-}
+//     p++;
+// }
 
 /*
 Output:

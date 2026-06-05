@@ -47,10 +47,10 @@
 
 // var allows redeclaration
 
-var x = 10;
-var x = 20;
+// var x = 10;
+// var x = 20;
 
-document.write("Value of x:", x);
+// document.write("Value of x:", x);
 
 
 
