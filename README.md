@@ -599,7 +599,7 @@ Displays output in browser console.
 console.log("Hello");
 ```
 
-# JavaScript & AngularJS Unique Questions
+# JavaScript & AngularJS Practice SET-1
 
 ## JavaScript Questions
 
@@ -1494,5 +1494,905 @@ What is NOT true about ng-repeat directive in AngularJS?
 45-B  46-B  47-D  48-C  49-B
 50-C  51-C  52-C  53-D  54-D
 ```
+
+
+
+# JavaScript & AngularJS Practice Set - 2
+
+## Total Questions: 50
+
+---
+
+# JavaScript Questions
+
+### Q1. Constant Variable
+
+**Hindi:**
+JavaScript में स्थिर (Constant) वेरिएबल घोषित करने के लिए किस कीवर्ड का उपयोग किया जाता है?
+
+**English:**
+Which keyword is used to declare a constant variable in JavaScript?
+
+* (A) let
+* (B) var
+* (C) const
+* (D) static
+
+**Answer:** (C) const
+
+---
+
+### Q2. Data Type
+
+**Hindi:**
+निम्नलिखित में से कौन सा JavaScript का वैध डेटा टाइप है?
+
+**English:**
+Which of the following is a valid JavaScript data type?
+
+* (A) float
+* (B) character
+* (C) boolean
+* (D) decimal
+
+**Answer:** (C) boolean
+
+---
+
+### Q3. typeof Operator
+
+**Hindi:**
+निम्न कोड का आउटपुट क्या होगा?
+
+```javascript
+console.log(typeof "Hello");
+```
+
+**English:**
+What will be the output?
+
+* (A) text
+* (B) string
+* (C) object
+* (D) char
+
+**Answer:** (B) string
+
+---
+
+### Q4. Assignment Operator
+
+**Hindi:**
+Assignment के लिए किस ऑपरेटर का उपयोग किया जाता है?
+
+**English:**
+Which operator is used for assignment?
+
+* (A) ==
+* (B) ===
+* (C) =
+* (D) !=
+
+**Answer:** (C) =
+
+---
+
+### Q5. Console Output
+
+**Hindi:**
+ब्राउज़र के Console में आउटपुट दिखाने के लिए किस method का उपयोग किया जाता है?
+
+**English:**
+Which method displays output in browser console?
+
+* (A) document.write()
+* (B) alert()
+* (C) console.log()
+* (D) print()
+
+**Answer:** (C) console.log()
+
+---
+
+### Q6. Loop
+
+**Hindi:**
+निम्नलिखित में से कौन सा loop कम से कम एक बार execute होता है?
+
+**English:**
+Which loop executes at least once?
+
+* (A) for
+* (B) while
+* (C) do...while
+* (D) foreach
+
+**Answer:** (C) do...while
+
+---
+
+### Q7. Comments
+
+**Hindi:**
+Single-line comment के लिए किस symbol का उपयोग किया जाता है?
+
+**English:**
+Which symbol is used for single-line comments?
+
+* (A) <!-- -->
+* (B) //
+* (C) /*
+* (D) #
+
+**Answer:** (B) //
+
+---
+
+### Q8. JavaScript
+
+**Hindi:**
+JavaScript क्या है?
+
+**English:**
+JavaScript is a:
+
+* (A) Markup Language
+* (B) Programming Language
+* (C) Database
+* (D) Operating System
+
+**Answer:** (B) Programming Language
+
+---
+
+### Q9. parseInt()
+
+**Hindi:**
+String को Integer में बदलने के लिए किस function का उपयोग किया जाता है?
+
+**English:**
+Which function converts string to integer?
+
+* (A) parseInt()
+* (B) toString()
+* (C) parseFloat()
+* (D) Integer()
+
+**Answer:** (A) parseInt()
+
+---
+
+### Q10. Document Object
+
+**Hindi:**
+वर्तमान वेब पेज को कौन सा object represent करता है?
+
+**English:**
+Which object represents the current webpage?
+
+* (A) navigator
+* (B) window
+* (C) document
+* (D) history
+
+**Answer:** (C) document
+
+---
+
+### Q11. Click Event
+
+**Hindi:**
+किस event का उपयोग mouse click पहचानने के लिए किया जाता है?
+
+**English:**
+Which event occurs when user clicks an element?
+
+* (A) onload
+* (B) onchange
+* (C) onclick
+* (D) onsubmit
+
+**Answer:** (C) onclick
+
+---
+
+### Q12. Equality Operator
+
+**Hindi:**
+निम्न कोड का आउटपुट क्या होगा?
+
+```javascript
+var x = 5;
+var y = "5";
+console.log(x == y);
+```
+
+**English:**
+What is the output?
+
+* (A) true
+* (B) false
+* (C) error
+* (D) undefined
+
+**Answer:** (A) true
+
+---
+
+### Q13. Array Method
+
+**Hindi:**
+Array के अंतिम element को हटाने के लिए किस method का उपयोग किया जाता है?
+
+**English:**
+Which method removes last element from an array?
+
+* (A) shift()
+* (B) pop()
+* (C) push()
+* (D) delete()
+
+**Answer:** (B) pop()
+
+---
+
+### Q14. Array Method
+
+**Hindi:**
+Array के अंत में element जोड़ने के लिए किस method का उपयोग किया जाता है?
+
+**English:**
+Which method adds element at end of array?
+
+* (A) push()
+* (B) pop()
+* (C) shift()
+* (D) splice()
+
+**Answer:** (A) push()
+
+---
+
+### Q15. String Concatenation
+
+**Hindi:**
+निम्न कोड का आउटपुट क्या होगा?
+
+```javascript
+console.log(10 + "5");
+```
+
+**English:**
+What will be the output?
+
+* (A) 15
+* (B) 105
+* (C) Error
+* (D) 10
+
+**Answer:** (B) 105
+
+---
+
+### Q16.
+
+**Hindi:**
+Function बनाने के लिए कौन सा keyword उपयोग किया जाता है?
+
+**English:**
+Which keyword is used to define a function?
+
+* (A) method
+* (B) define
+* (C) function
+* (D) func
+
+**Answer:** (C) function
+
+---
+
+### Q17.
+
+**Hindi:**
+Loop को रोकने के लिए किस statement का उपयोग किया जाता है?
+
+**English:**
+Which statement is used to stop loop execution?
+
+* (A) continue
+* (B) stop
+* (C) break
+* (D) return
+
+**Answer:** (C) break
+
+---
+
+### Q18.
+
+**Hindi:**
+ID द्वारा element प्राप्त करने के लिए कौन सा method उपयोग किया जाता है?
+
+**English:**
+Which method is used to select element by ID?
+
+* (A) getElementById()
+* (B) queryById()
+* (C) getId()
+* (D) getElements()
+
+**Answer:** (A) getElementById()
+
+---
+
+### Q19.
+
+**Hindi:**
+`typeof null` का परिणाम क्या होगा?
+
+**English:**
+What is the result of `typeof null`?
+
+* (A) null
+* (B) object
+* (C) undefined
+* (D) string
+
+**Answer:** (B) object
+
+---
+
+### Q20.
+
+**Hindi:**
+JSON String को Object में बदलने के लिए किस method का उपयोग किया जाता है?
+
+**English:**
+Which method converts JSON string into object?
+
+* (A) JSON.parse()
+* (B) JSON.stringify()
+* (C) parseJSON()
+* (D) objectJSON()
+
+**Answer:** (A) JSON.parse()
+
+---
+
+### Q21.
+
+**Hindi:**
+Object को JSON String में बदलने के लिए किस method का उपयोग किया जाता है?
+
+**English:**
+Which method converts object into JSON string?
+
+* (A) JSON.object()
+* (B) JSON.parse()
+* (C) JSON.stringify()
+* (D) stringify()
+
+**Answer:** (C) JSON.stringify()
+
+---
+
+### Q22.
+
+**Hindi:**
+कौन सा operator value और datatype दोनों की तुलना करता है?
+
+**English:**
+Which operator checks both value and type?
+
+* (A) ==
+* (B) =
+* (C) ===
+* (D) !=
+
+**Answer:** (C) ===
+
+---
+
+### Q23.
+
+**Hindi:**
+Array elements को String में जोड़ने के लिए किस method का उपयोग किया जाता है?
+
+**English:**
+Which array method joins elements into string?
+
+* (A) split()
+* (B) join()
+* (C) concat()
+* (D) merge()
+
+**Answer:** (B) join()
+
+---
+
+### Q24.
+
+**Hindi:**
+Block-scoped variable बनाने के लिए किस keyword का उपयोग किया जाता है?
+
+**English:**
+Which keyword creates block-scoped variable?
+
+* (A) var
+* (B) let
+* (C) global
+* (D) static
+
+**Answer:** (B) let
+
+---
+
+### Q25.
+
+**Hindi:**
+OK और Cancel बटन वाला popup दिखाने के लिए कौन सा method उपयोग किया जाता है?
+
+**English:**
+Which method displays popup with OK and Cancel buttons?
+
+* (A) alert()
+* (B) prompt()
+* (C) confirm()
+* (D) popup()
+
+**Answer:** (C) confirm()
+
+### Q26. Navigator Object
+
+**Hindi:**
+ब्राउज़र की जानकारी किस object में संग्रहित होती है?
+
+**English:**
+Which object contains browser information?
+
+* (A) navigator
+* (B) history
+* (C) screen
+* (D) document
+
+**Answer:** (A) navigator
+
+---
+
+### Q27. Boolean Conversion
+
+**Hindi:**
+निम्न का आउटपुट क्या होगा?
+
+```javascript
+Boolean(1)
+```
+
+**English:**
+What is the output of:
+
+```javascript
+Boolean(1)
+```
+
+* (A) false
+* (B) true
+* (C) 1
+* (D) Error
+
+**Answer:** (B) true
+
+---
+
+### Q28. Page Load Event
+
+**Hindi:**
+जब वेब पेज पूरी तरह लोड हो जाता है तब कौन सा event execute होता है?
+
+**English:**
+Which event occurs when page finishes loading?
+
+* (A) onclick
+* (B) onload
+* (C) onchange
+* (D) onsubmit
+
+**Answer:** (B) onload
+
+---
+
+### Q29. Array Method
+
+**Hindi:**
+Array के पहले element को हटाने के लिए किस method का उपयोग किया जाता है?
+
+**English:**
+Which method removes the first array element?
+
+* (A) pop()
+* (B) shift()
+* (C) splice()
+* (D) push()
+
+**Answer:** (B) shift()
+
+---
+
+### Q30. Script Tag
+
+**Hindi:**
+JavaScript कोड किस tag के अंदर लिखा जाता है?
+
+**English:**
+JavaScript code can be written inside:
+
+* (A) `<script>`
+* (B) `<javascript>`
+* (C) `<js>`
+* (D) `<code>`
+
+**Answer:** (A) `<script>`
+
+---
+
+# AngularJS Questions
+
+### Q31. AngularJS Organization
+
+**Hindi:**
+AngularJS का विकास किस कंपनी द्वारा किया गया?
+
+**English:**
+AngularJS is maintained by:
+
+* (A) Facebook
+* (B) Google
+* (C) Microsoft
+* (D) Oracle
+
+**Answer:** (B) Google
+
+---
+
+### Q32. ng-app Directive
+
+**Hindi:**
+AngularJS Application प्रारंभ करने के लिए कौन सा directive उपयोग किया जाता है?
+
+**English:**
+Which directive initializes AngularJS application?
+
+* (A) ng-model
+* (B) ng-repeat
+* (C) ng-app
+* (D) ng-bind
+
+**Answer:** (C) ng-app
+
+---
+
+### Q33. ng-model Directive
+
+**Hindi:**
+HTML controls को application data से bind करने के लिए कौन सा directive उपयोग किया जाता है?
+
+**English:**
+Which directive binds data to HTML controls?
+
+* (A) ng-model
+* (B) ng-app
+* (C) ng-repeat
+* (D) ng-init
+
+**Answer:** (A) ng-model
+
+---
+
+### Q34. ng-repeat Directive
+
+**Hindi:**
+HTML elements को बार-बार प्रदर्शित करने के लिए कौन सा directive उपयोग किया जाता है?
+
+**English:**
+Which directive repeats HTML elements?
+
+* (A) ng-model
+* (B) ng-repeat
+* (C) ng-bind
+* (D) ng-app
+
+**Answer:** (B) ng-repeat
+
+---
+
+### Q35. AngularJS Expression
+
+**Hindi:**
+AngularJS Expressions किसके अंदर लिखे जाते हैं?
+
+**English:**
+AngularJS expressions are written inside:
+
+* (A) (( ))
+* (B) {{ }}
+* (C) [[ ]]
+* (D) << >>
+
+**Answer:** (B) {{ }}
+
+---
+
+### Q36. ng-init Directive
+
+**Hindi:**
+Application data को initialize करने के लिए कौन सा directive उपयोग किया जाता है?
+
+**English:**
+Which directive initializes application data?
+
+* (A) ng-init
+* (B) ng-app
+* (C) ng-repeat
+* (D) ng-view
+
+**Answer:** (A) ng-init
+
+---
+
+### Q37. Uppercase Filter
+
+**Hindi:**
+Text को uppercase में बदलने के लिए कौन सा filter उपयोग किया जाता है?
+
+**English:**
+Which filter converts text to uppercase?
+
+* (A) uppercase
+* (B) upper
+* (C) capital
+* (D) textUpper
+
+**Answer:** (A) uppercase
+
+---
+
+### Q38. ng-bind Directive
+
+**Hindi:**
+HTML content को bind करने के लिए कौन सा directive उपयोग किया जाता है?
+
+**English:**
+Which directive binds HTML content?
+
+* (A) ng-model
+* (B) ng-bind
+* (C) ng-repeat
+* (D) ng-form
+
+**Answer:** (B) ng-bind
+
+---
+
+### Q39. MVC Architecture
+
+**Hindi:**
+AngularJS किस architecture को follow करता है?
+
+**English:**
+AngularJS follows:
+
+* (A) MVC
+* (B) Waterfall
+* (C) Spiral
+* (D) RAD
+
+**Answer:** (A) MVC
+
+---
+
+### Q40. HTTP Service
+
+**Hindi:**
+HTTP Requests भेजने के लिए कौन सी service उपयोग की जाती है?
+
+**English:**
+Which service is used for HTTP requests?
+
+* (A) $route
+* (B) $scope
+* (C) $http
+* (D) $window
+
+**Answer:** (C) $http
+
+---
+
+### Q41. Form Directive
+
+**Hindi:**
+Form बनाने के लिए कौन सा directive उपयोग किया जाता है?
+
+**English:**
+Which directive is used for forms?
+
+* (A) ng-form
+* (B) ng-repeat
+* (C) ng-view
+* (D) ng-switch
+
+**Answer:** (A) ng-form
+
+---
+
+### Q42. Filter Symbol
+
+**Hindi:**
+AngularJS में filter के लिए कौन सा symbol उपयोग किया जाता है?
+
+**English:**
+Which symbol is used for filters?
+
+* (A) |
+* (B) ||
+* (C) &
+* (D) %
+
+**Answer:** (A) |
+
+---
+
+### Q43. Scope Object
+
+**Hindi:**
+Controller और View के बीच data share करने के लिए कौन सा object उपयोग किया जाता है?
+
+**English:**
+Which object connects controller and view?
+
+* (A) $scope
+* (B) $http
+* (C) $route
+* (D) $window
+
+**Answer:** (A) $scope
+
+---
+
+### Q44. ng-show Directive
+
+**Hindi:**
+HTML elements को show/hide करने के लिए कौन सा directive उपयोग किया जाता है?
+
+**English:**
+Which directive shows/hides elements?
+
+* (A) ng-show
+* (B) ng-repeat
+* (C) ng-model
+* (D) ng-bind
+
+**Answer:** (A) ng-show
+
+---
+
+### Q45. Angular Module
+
+**Hindi:**
+AngularJS में module बनाने के लिए कौन सा method उपयोग किया जाता है?
+
+**English:**
+Which method is used to create AngularJS module?
+
+* (A) createModule()
+* (B) angular.module()
+* (C) module.create()
+* (D) ng-module()
+
+**Answer:** (B) angular.module()
+
+---
+
+### Q46. Angular Controller
+
+**Hindi:**
+AngularJS में Controller को define करने के लिए कौन सा method उपयोग किया जाता है?
+
+**English:**
+Which method is used to define a controller?
+
+* (A) angular.scope()
+* (B) app.controller()
+* (C) app.module()
+* (D) ng-controller()
+
+**Answer:** (B) app.controller()
+
+---
+
+### Q47. Lowercase Filter
+
+**Hindi:**
+Text को lowercase में बदलने के लिए कौन सा filter उपयोग किया जाता है?
+
+**English:**
+Which filter converts text to lowercase?
+
+* (A) uppercase
+* (B) currency
+* (C) lowercase
+* (D) number
+
+**Answer:** (C) lowercase
+
+---
+
+### Q48. Data Binding
+
+**Hindi:**
+AngularJS की सबसे महत्वपूर्ण विशेषता क्या है?
+
+**English:**
+Which is a key feature of AngularJS?
+
+* (A) File Handling
+* (B) Two-Way Data Binding
+* (C) Database Creation
+* (D) Networking
+
+**Answer:** (B) Two-Way Data Binding
+
+---
+
+### Q49. ng-controller Directive
+
+**Hindi:**
+Controller को HTML element से जोड़ने के लिए कौन सा directive उपयोग किया जाता है?
+
+**English:**
+Which directive attaches controller to HTML element?
+
+* (A) ng-controller
+* (B) ng-app
+* (C) ng-init
+* (D) ng-bind
+
+**Answer:** (A) ng-controller
+
+---
+
+### Q50. Currency Filter
+
+**Hindi:**
+Currency format में value दिखाने के लिए कौन सा filter उपयोग किया जाता है?
+
+**English:**
+Which filter is used to display currency values?
+
+* (A) uppercase
+* (B) lowercase
+* (C) currency
+* (D) date
+
+**Answer:** (C) currency
+
+---
+
+# Answer Key (Q1–Q50)
+
+```text
+1-C   2-C   3-B   4-C   5-C
+6-C   7-B   8-B   9-A   10-C
+11-C  12-A  13-B  14-A  15-B
+16-C  17-C  18-A  19-B  20-A
+21-C  22-C  23-B  24-B  25-C
+26-A  27-B  28-B  29-B  30-A
+
+31-B  32-C  33-A  34-B  35-B
+36-A  37-A  38-B  39-A  40-C
+41-A  42-A  43-A  44-A  45-B
+46-B  47-C  48-B  49-A  50-C
+```
+
+
 
 ---
