@@ -844,7 +844,7 @@ console.log(fullName);
 ### Output
 
 ```text
-abhi
+abhi kumar
 ```
 
 ---
