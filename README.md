@@ -1,4 +1,64 @@
 # JavaScript Basics Notes
+# Table of Contents
+
+- [Introduction to JavaScript](#introduction-to-javascript)
+- [Features of JavaScript](#features-of-javascripts)
+- [Variables in JavaScript](#variables-in-javascript)
+  - [var Keyword](#var-keyword)
+  - [let Keyword](#let-keyword)
+  - [const Keyword](#const-keyword)
+  - [Difference Between var, let and const](#difference-between-var-let-and-const)
+- [Data Types in JavaScript](#data-types-in-javascript)
+  - [Primitive Data Types](#primitive-data-types)
+  - [typeof Operator](#typeof-operator)
+  - [Dynamic Typing](#dynamic-typing)
+- [Operators in JavaScript](#operators-in-javascript)
+  - [Arithmetic Operators](#arithmetic-operators)
+  - [Assignment Operators](#assignment-operators)
+  - [Comparison Operators](#comparison-operators)
+  - [Logical Operators](#logical-operators)
+  - [Ternary Operator](#ternary-operator)
+- [Control Statements](#control-statements)
+  - [if Statement](#if-statement)
+  - [if-else Statement](#if-else-statement)
+  - [else-if Ladder](#else-if-ladder)
+  - [switch Statement](#switch-statement)
+- [Loops in JavaScript](#loops-in-javascript)
+  - [for Loop](#for-loop)
+  - [while Loop](#while-loop)
+  - [do-while Loop](#do-while-loop)
+  - [Difference Between Loops](#difference-between-loops)
+- [Jump Statements](#jump-statements)
+  - [break](#break)
+  - [continue](#continue)
+- [Output Methods](#output-methods)
+  - [document.write()](#documentwrite)
+  - [console.log()](#consolelog)
+
+# JavaScript Functions
+
+- [What is a Function?](#what-is-a-function)
+- [Function Declaration](#1-function-declaration-function-definition)
+- [Function with Multiple Statements](#2-function-with-multiple-statements)
+- [Function Parameters](#3-function-parameters)
+- [Function with Multiple Parameters](#4-function-with-multiple-parameters)
+- [Return Statement](#5-return-statement)
+- [Returning Strings](#6-returning-strings)
+- [Function Expression](#7-function-expression)
+- [Function Expression Example](#8-function-expression-example)
+- [Arrow Functions (ES6)](#9-arrow-functions-es6)
+- [Short Arrow Function](#10-short-arrow-function)
+- [Comparison of Function Types](#comparison-of-function-types)
+- [Function Flow](#function-flow)
+- [Quick Revision](#quick-revision)
+- [Summary](#summary)
+
+# Practice Sets
+
+- [JavaScript & AngularJS Practice Set - 1](#javascript--angularjs-practice-set-1)
+- [Answer Key - Set 1](#javascript--angularjs-question-bank--answer-key)
+- [JavaScript & AngularJS Practice Set - 2](#javascript--angularjs-practice-set---2)
+- [Answer Key - Set 2](#answer-key-q1q50)
 
 ## Introduction to JavaScript
 JavaScript is a lightweight, object-oriented programming language that is used to make web pages dynamic and interactive. With the help of JavaScript, we can create button clicks, form validation, popup messages, animations and many more interactive features.
@@ -598,6 +658,386 @@ Displays output in browser console.
 ```javascript
 console.log("Hello");
 ```
+
+# JavaScript Functions Notes
+
+## What is a Function?
+
+A function is a block of code designed to perform a specific task. Functions help make code reusable, organized, and easier to maintain.
+
+---
+
+# 1. Function Declaration (Function Definition)
+
+A function is created using the `function` keyword.
+
+### Syntax
+
+```javascript
+function functionName() {
+    // code
+}
+```
+
+### Example
+
+```javascript
+function sayMyName() {
+    console.log("abhi");
+}
+```
+
+### Function Call
+
+```javascript
+sayMyName();
+```
+
+### Output
+
+```text
+abhi
+```
+
+---
+
+# 2. Function with Multiple Statements
+
+Functions can contain loops, conditions, and other logic.
+
+### Example
+
+```javascript
+function printCounting() {
+    for(let i = 1; i <= 100; i++) {
+        console.log(i);
+    }
+}
+
+printCounting();
+```
+
+### Output
+
+```text
+1
+2
+3
+...
+100
+```
+
+---
+
+# 3. Function Parameters
+
+Parameters are variables that receive values when the function is called.
+
+### Example
+
+```javascript
+function printNumber(num) {
+    console.log("Printing Number:", num);
+}
+
+printNumber(5);
+```
+
+### Output
+
+```text
+Printing Number: 5
+```
+
+### Key Terms
+
+| Term | Meaning |
+|--------|---------|
+| Parameter | Variable declared in function definition |
+| Argument | Actual value passed during function call |
+
+Example:
+
+```javascript
+printNumber(5);
+```
+
+- `num` → Parameter
+- `5` → Argument
+
+---
+
+# 4. Function with Multiple Parameters
+
+### Example
+
+```javascript
+function getAverage(num1, num2) {
+    let avg = (num1 + num2) / 2;
+    console.log("Average:", avg);
+}
+
+getAverage(3, 70);
+```
+
+### Output
+
+```text
+Average: 36.5
+```
+
+---
+
+# 5. Return Statement
+
+The `return` keyword sends a value back from the function.
+
+### Example
+
+```javascript
+function getSum(a, b, c) {
+    let sum = a + b + c;
+    return sum;
+}
+
+let ans = getSum(1, 2, 3);
+console.log(ans);
+```
+
+### Output
+
+```text
+6
+```
+
+### Important Points
+
+- `return` immediately stops function execution.
+- Any code after `return` is unreachable.
+
+Example:
+
+```javascript
+function test() {
+    return 10;
+
+    console.log("Hello"); // Unreachable code
+}
+```
+
+---
+
+# 6. Returning Strings
+
+### Example
+
+```javascript
+function getMyName(firstName, lastName) {
+    let fullName = firstName + " " + lastName;
+    return fullName;
+}
+
+let fullName = getMyName("Love", "Babbar");
+console.log(fullName);
+```
+
+### Output
+
+```text
+abhi
+```
+
+---
+
+# 7. Function Expression
+
+A function can be stored inside a variable.
+
+### Syntax
+
+```javascript
+const variableName = function() {
+    // code
+};
+```
+
+### Example
+
+```javascript
+const getMultiplication = function(a, b) {
+    return a * b;
+};
+
+let ans = getMultiplication(2, 20);
+console.log(ans);
+```
+
+### Output
+
+```text
+40
+```
+
+### Characteristics
+
+- Stored inside a variable.
+- Can be passed as an argument.
+- Useful in callbacks and event handling.
+
+---
+
+# 8. Function Expression Example
+
+### Square of a Number
+
+```javascript
+let squareNumber = function(num) {
+    return num ** 2;
+};
+
+let ans = squareNumber(5);
+console.log(ans);
+```
+
+### Output
+
+```text
+25
+```
+
+---
+
+# 9. Arrow Functions (ES6)
+
+Arrow functions provide a shorter syntax for writing functions.
+
+### Syntax
+
+```javascript
+const functionName = (parameters) => {
+    // code
+};
+```
+
+### Example
+
+```javascript
+let getExp = (x, y) => {
+    let ans = x ** y;
+    return ans;
+};
+
+console.log(getExp(2, 10));
+```
+
+### Output
+
+```text
+1024
+```
+
+---
+
+# 10. Short Arrow Function
+
+When there is only one statement, `return` and `{}` can be omitted.
+
+### Example
+
+```javascript
+const square = num => num ** 2;
+
+console.log(square(5));
+```
+
+### Output
+
+```text
+25
+```
+
+---
+
+# Comparison of Function Types
+
+| Feature | Function Declaration | Function Expression | Arrow Function |
+|----------|---------------------|---------------------|----------------|
+| Syntax | Traditional | Stored in variable | Short syntax |
+| Hoisting | Yes | No | No |
+| `this` keyword | Own `this` | Own `this` | Inherits parent `this` |
+| ES6 Feature | No | No | Yes |
+
+---
+
+# Function Flow
+
+```text
+Function Definition
+        ↓
+Function Call
+        ↓
+Arguments Passed
+        ↓
+Function Executes
+        ↓
+Return Value (Optional)
+        ↓
+Output
+```
+
+---
+
+# Quick Revision
+
+### Function Declaration
+
+```javascript
+function greet() {
+    console.log("Hello");
+}
+```
+
+### Function with Parameters
+
+```javascript
+function greet(name) {
+    console.log(name);
+}
+```
+
+### Function Returning Value
+
+```javascript
+function add(a, b) {
+    return a + b;
+}
+```
+
+### Function Expression
+
+```javascript
+const add = function(a, b) {
+    return a + b;
+};
+```
+
+### Arrow Function
+
+```javascript
+const add = (a, b) => a + b;
+```
+
+---
+
+# Summary
+
+- Functions are reusable blocks of code.
+- Parameters receive values from arguments.
+- `return` sends a value back and ends function execution.
+- Function Expressions store functions inside variables.
+- Arrow Functions provide shorter syntax and were introduced in ES6.
+- Functions improve code readability, reusability, and maintainability.
+
 
 # JavaScript & AngularJS Practice SET-1
 
