@@ -837,7 +837,7 @@ function getMyName(firstName, lastName) {
     return fullName;
 }
 
-let fullName = getMyName("Love", "Babbar");
+let fullName = getMyName("abhi", "kumar");
 console.log(fullName);
 ```
 
