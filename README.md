@@ -1065,7 +1065,7 @@ An object is a collection of key-value pairs used to store related data.
 
 ```javascript
 let obj = {
-    name: "Love",
+    name: "abhi",
     age: 25,
     weight: 85,
     height: "6ft 1in"
@@ -1076,7 +1076,7 @@ let obj = {
 
 ```javascript
 {
-    name: "Love",
+    name: "abhi",
     age: 25,
     weight: 85,
     height: "6ft 1in"
@@ -1095,7 +1095,7 @@ console.log(obj["age"]);
 ### Output
 
 ```text
-Love
+abhi
 25
 ```
 
@@ -1114,7 +1114,7 @@ for(let key in obj) {
 ### Output
 
 ```text
-name Love
+name abhi
 age 25
 weight 85
 height 6ft 1in
@@ -1159,7 +1159,7 @@ let arr = [1, 2, 3, 4, 5];
 ## Array Constructor
 
 ```javascript
-let brr = new Array("love", 100, true);
+let brr = new Array("abhi", 100, true);
 ```
 
 ---
@@ -1213,7 +1213,7 @@ arr.shift();
 Adds element at the beginning.
 
 ```javascript
-arr.unshift("Love");
+arr.unshift("abhi");
 ```
 
 ---
@@ -1237,7 +1237,7 @@ brr.splice(1, 0, "Kunal");
 ### Result
 
 ```javascript
-["Love Babbar", "Kunal", 100, true]
+["abhi Kumar", "Kunal", 100, true]
 ```
 
 ---
@@ -1313,7 +1313,7 @@ for(let value of arr) {
 ### String Example
 
 ```javascript
-let fullName = "babbar";
+let fullName = "Kumar";
 
 for(let char of fullName) {
     console.log(char);
