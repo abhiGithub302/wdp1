@@ -52,6 +52,22 @@
 - [Function Flow](#function-flow)
 - [Quick Revision](#quick-revision)
 - [Summary](#summary)
+- [Objects](#objects)
+  - [Creating an Object](#creating-an-object)
+  - [Accessing Object Properties](#accessing-object-properties)
+  - [for...in Loop](#forin-loop)
+  - [Object Methods](#object-methods)
+- [Arrays](#arrays)
+  - [Creating Arrays](#creating-arrays)
+  - [Array Constructor](#array-constructor)
+  - [Basic Array Methods](#basic-array-methods)
+- [Array Iteration Methods](#array-iteration-methods)
+  
+  - [forEach()](#foreach)
+  - [for...of Loop](#forof-loop)
+- [Example: Sum of Array Elements](#example-sum-of-array-elements)
+
+---
 
 # Practice Sets
 
@@ -1037,6 +1053,477 @@ const add = (a, b) => a + b;
 - Function Expressions store functions inside variables.
 - Arrow Functions provide shorter syntax and were introduced in ES6.
 - Functions improve code readability, reusability, and maintainability.
+
+# Creating Objects and Arrays in JavaScript
+
+
+# Objects
+
+An object is a collection of key-value pairs used to store related data.
+
+## Creating an Object
+
+```javascript
+let obj = {
+    name: "Love",
+    age: 25,
+    weight: 85,
+    height: "6ft 1in"
+};
+```
+
+### Output
+
+```javascript
+{
+    name: "Love",
+    age: 25,
+    weight: 85,
+    height: "6ft 1in"
+}
+```
+
+---
+
+## Accessing Object Properties
+
+```javascript
+console.log(obj.name);
+console.log(obj["age"]);
+```
+
+### Output
+
+```text
+Love
+25
+```
+
+---
+
+## for...in Loop
+
+Used to iterate over object properties.
+
+```javascript
+for(let key in obj) {
+    console.log(key, obj[key]);
+}
+```
+
+### Output
+
+```text
+name Love
+age 25
+weight 85
+height 6ft 1in
+```
+
+---
+
+## Object Methods
+
+Objects can contain functions called methods.
+
+```javascript
+let obj = {
+    greet: function() {
+        console.log("Hello");
+    }
+};
+
+obj.greet();
+```
+
+### Output
+
+```text
+Hello
+```
+
+---
+
+# Arrays
+
+An array stores multiple values in a single variable.
+
+## Creating Arrays
+
+```javascript
+let arr = [1, 2, 3, 4, 5];
+```
+
+---
+
+## Array Constructor
+
+```javascript
+let brr = new Array("love", 100, true);
+```
+
+---
+
+# Basic Array Methods
+
+## push()
+
+Adds element at the end.
+
+```javascript
+arr.push(10);
+```
+
+### Before
+
+```javascript
+[1,2,3]
+```
+
+### After
+
+```javascript
+[1,2,3,10]
+```
+
+---
+
+## pop()
+
+Removes last element.
+
+```javascript
+arr.pop();
+```
+
+---
+
+## shift()
+
+Removes first element.
+
+```javascript
+arr.shift();
+```
+
+---
+
+## unshift()
+
+Adds element at the beginning.
+
+```javascript
+arr.unshift("Love");
+```
+
+---
+
+## splice()
+
+Adds, removes, or replaces elements.
+
+### Syntax
+
+```javascript
+array.splice(startIndex, deleteCount, newElement);
+```
+
+### Example
+
+```javascript
+brr.splice(1, 0, "Kunal");
+```
+
+### Result
+
+```javascript
+["Love Babbar", "Kunal", 100, true]
+```
+
+---
+
+## slice()
+
+Returns a portion of an array.
+
+```javascript
+arr.slice(1, 3);
+```
+
+### Example
+
+```javascript
+[10,20,30,40]
+```
+
+### Output
+
+```javascript
+[20,30]
+```
+
+---
+
+
+## forEach()
+
+Executes a function for every element.
+
+```javascript
+arr.forEach((value, index) => {
+    console.log(value, index);
+});
+```
+
+### Output
+
+```text
+10 0
+20 1
+30 2
+```
+
+---
+
+## for...of Loop
+
+Used to iterate over iterable objects like arrays and strings.
+
+### Array Example
+
+```javascript
+let arr = [10,20,30,40];
+
+for(let value of arr) {
+    console.log(value);
+}
+```
+
+### Output
+
+```text
+10
+20
+30
+40
+```
+
+---
+
+### String Example
+
+```javascript
+let fullName = "babbar";
+
+for(let char of fullName) {
+    console.log(char);
+}
+```
+
+### Output
+
+```text
+b
+a
+b
+b
+a
+r
+```
+
+---
+
+# Example: Sum of Array Elements
+
+```javascript
+let arr = [10,20,30,40,50];
+
+let getSum = (arr) => {
+    let sum = 0;
+
+    arr.forEach((value) => {
+        sum = sum + value;
+    });
+
+    return sum;
+}
+
+let totalSum = getSum(arr);
+
+console.log(totalSum);
+```
+
+### Output
+
+```text
+150
+```
+
+---
+# JavaScript Popup Boxes
+
+JavaScript Popup Boxes are small dialog boxes used to interact with users.
+
+**Hinglish:** JavaScript Popup Boxes chhote dialog boxes hote hain jo user ke saath interaction karne ke liye use kiye jaate hain.
+
+There are **three types of Popup Boxes** in JavaScript:
+
+1. Alert Box
+2. Confirm Box
+3. Prompt Box
+
+---
+
+# 1. Alert Box
+
+### English
+
+An Alert Box displays a message to the user.
+
+### Hinglish
+
+Alert Box user ko sirf ek message dikhata hai.
+
+### Syntax
+
+```javascript
+alert("Welcome to JavaScript!");
+```
+
+### Example
+
+```javascript
+alert("Welcome to JavaScript!");
+```
+
+### Real-Life Example
+
+**English:** After successful login, a message is displayed.
+
+**Hinglish:** Login successful hone ke baad ek message show hota hai.
+
+```javascript
+alert("Login Successful!");
+```
+
+---
+
+# 2. Confirm Box
+
+### English
+
+A Confirm Box asks the user to confirm an action.
+
+### Hinglish
+
+Confirm Box user se kisi action ki confirmation leta hai.
+
+### Syntax
+
+```javascript
+confirm("Do you want to continue?");
+```
+
+### Example
+
+```javascript
+let result = confirm("Do you want to continue?");
+console.log(result);
+```
+
+### Output
+
+* OK → true
+* Cancel → false
+
+### Real-Life Example
+
+**English:** Before submitting an exam form, confirmation is requested.
+
+**Hinglish:** Exam form submit karne se pehle confirmation li jaati hai.
+
+```javascript
+let submitForm = confirm("Are you sure you want to submit?");
+```
+
+---
+
+# 3. Prompt Box
+
+### English
+
+A Prompt Box allows the user to enter data.
+
+### Hinglish
+
+Prompt Box user se input lene ke liye use hota hai.
+
+### Syntax
+
+```javascript
+prompt("Enter your name:");
+```
+
+### Example
+
+```javascript
+let name = prompt("Enter your name");
+
+console.log("Welcome " + name);
+```
+
+### Real-Life Example
+
+**English:** During student registration, the user enters their name.
+
+**Hinglish:** Student registration ke time user apna naam enter karta hai.
+
+```javascript
+let studentName = prompt("Enter Your Name");
+alert("Welcome " + studentName);
+```
+
+---
+
+# Complete Example
+
+```javascript
+alert("Welcome to Student Portal");
+
+let name = prompt("Enter Your Name");
+
+let confirmLogin = confirm("Do you want to Login?");
+
+console.log("Name:", name);
+console.log("Login Status:", confirmLogin);
+```
+
+---
+
+# Flow Diagram
+
+```text
+Alert Box
+    ↓
+Prompt Box
+    ↓
+Confirm Box
+    ↓
+Result
+```
+
+---
+
+
+# Quick Summary
+
+| Popup Box | English Purpose      | Hinglish Purpose   |
+| --------- | -------------------- | ------------------ |
+| Alert     | Display a message    | Message dikhana    |
+| Confirm   | Ask for confirmation | Confirmation lena  |
+| Prompt    | Take user input      | User se input lena |
+
+
 
 
 # JavaScript & AngularJS Practice SET-1
