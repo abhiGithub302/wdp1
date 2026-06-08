@@ -9,6 +9,11 @@
 // 1. FOR LOOP
 // ==========================================================
 
+
+for(; ;)
+{
+    document.write("hello")
+}
 // Used when the number of iterations is known.
 
 // Syntax:
