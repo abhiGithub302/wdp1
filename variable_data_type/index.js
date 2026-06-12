@@ -107,6 +107,14 @@
 // let a = 20;
 // let a = 30; // SyntaxError
 
+// Note:-
+// Redeclaration:-
+
+// Redeclaration means declaring a variable again with the same name in the same scope.
+
+// Reassignment:-
+
+// Reassignment means changing the value of an already declared variable.
 
 
 
@@ -143,49 +151,56 @@
 
 
 // ==========================================================
-// 8. LARGE NUMBERS IN JAVASCRIPT
+// 12. JAVASCRIPT DATA TYPES
 // ==========================================================
 
-// JavaScript Number datatype has limitations.
-// Very large numbers lose precision.
+// JavaScript Data Types
 
-// let bigNumber =
-// 923691643589612956198435971349858734895674398175698173971389678913768917638965718936789173598671893768917368973896718976891378917;
-
-// document.write("Large Number:", bigNumber);
-
+// 1. String
+// let studentName = "Abhi";
+// document.write("String Value: " + studentName + "<br>");
+// document.write("Type: " + typeof studentName + "<br><br>");
 
 
+// 2. Number
+// let marks = 95;
+// document.write("Number Value: " + marks + "<br>");
+// document.write("Type: " + typeof marks + "<br><br>");
 
+
+// 3. Boolean
+// let isPassed = true;
+// document.write("Boolean Value: " + isPassed + "<br>");
+// document.write("Type: " + typeof isPassed + "<br><br>");
+
+
+// 4. Undefined
+// let address;
+// document.write("Undefined Value: " + address + "<br>");
+// document.write("Type: " + typeof address + "<br><br>");
+
+
+// 5. Null
+// let salary = null;
+// document.write("Null Value: " + salary + "<br>");
+// document.write("Type: " + typeof salary + "<br>");
+// document.write("(JavaScript Bug: null returns object)<br><br>");
+
+
+// 6. BigInt
+// let population = 123456789123456789123456789n;
+// document.write("BigInt Value: " + population + "<br>");
+// document.write("Type: " + typeof population + "<br><br>");
+
+
+// 7. Symbol
+// let uniqueId = Symbol("id");
+// document.write("Type of Symbol: " + typeof uniqueId + "<br><br>");
 
 
 // ==========================================================
-// 9. BIGINT DATATYPE
+// NON-PRIMITIVE DATA TYPES
 // ==========================================================
-
-// Use 'n' at the end to create a BigInt.
-
-// let bigIntNumber =
-// 923691643589612956198435971349858734895674398175698173971389678913768917638965718936789173598671893768917368973896718976891378917n;
-
-
-//bigint declare using BigInt() 
-// let bigIntNumber =BigInt(923691643589612956198435971349858734895674398175698173971389678913768917638965718936789173598671893768917368973896718976891378917);
-// document.write("BigInt Number:", bigIntNumber);
-
-
-
-// ==========================================================
-// 10. UNDEFINED DATATYPE
-// ==========================================================
-
-// Variable declared but value not assigned
-
-// let mark;
-
-// document.write("Value of mark:", mark);
-// document.write("Type of mark:", typeof mark);
-
 
 
 // ==========================================================
