@@ -93,7 +93,7 @@ JavaScript is a lightweight, object-oriented programming language that is used t
 * Login Form Validation
 * Calculator me calculations karna
 
-## One-Line Definition👉 JavaScript ek programming language hai jo websites ko dynamic aur interactive banati hai.
+
 
 
 ### Uses of JavaScript
