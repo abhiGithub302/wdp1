@@ -547,20 +547,71 @@ console.log(!false); // true
 ```
 ## 5. Increment and Decrement Operators
 
+Increment (`++`) increases a variable's value by 1, while Decrement (`--`) decreases a variable's value by 1.
+
 | Operator | Description    |
 | -------- | -------------- |
 | `++`     | Increment by 1 |
 | `--`     | Decrement by 1 |
 
-```javascript
-let count = 5;
+### Pre-Increment (`++x`)
 
-count++;
-console.log(count); // 6
+The value is incremented **before** it is used.
 
-count--;
-console.log(count); // 5
+```javascript id="y8r72s"
+let x = 5;
+
+console.log(++x); // 6
+console.log(x);   // 6
 ```
+
+### Post-Increment (`x++`)
+
+The value is used first, then incremented.
+
+```javascript id="mp88c4"
+let x = 5;
+
+console.log(x++); // 5
+console.log(x);   // 6
+```
+
+### Pre-Decrement (`--x`)
+
+The value is decremented **before** it is used.
+
+```javascript id="7i1xt8"
+let x = 5;
+
+console.log(--x); // 4
+console.log(x);   // 4
+```
+
+### Post-Decrement (`x--`)
+
+The value is used first, then decremented.
+
+```javascript id="k9yewm"
+let x = 5;
+
+console.log(x--); // 5
+console.log(x);   // 4
+```
+
+### Comparison Example
+
+```javascript id="h0jdoe"
+let a = 5;
+let b = 5;
+
+console.log(++a); // 6 (increment first)
+console.log(b++); // 5 (use first, increment later)
+
+console.log(a);   // 6
+console.log(b);   // 6
+```
+
+
 ## 6. Bitwise Operators
 
 Bitwise operators work on the binary representation of numbers.
