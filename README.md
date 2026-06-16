@@ -12,12 +12,21 @@
   - [Primitive Data Types](#primitive-data-types)
   - [typeof Operator](#typeof-operator)
   - [Dynamic Typing](#dynamic-typing)
-- [Operators in JavaScript](#operators-in-javascript)
-  - [Arithmetic Operators](#arithmetic-operators)
-  - [Assignment Operators](#assignment-operators)
-  - [Comparison Operators](#comparison-operators)
-  - [Logical Operators](#logical-operators)
-  - [Ternary Operator](#ternary-operator)
+- # JavaScript Operators
+
+Operators are symbols used to perform operations on variables and values.
+
+## Table of Contents
+
+- [JavaScript Operators](#javascript-operators)
+  - [1. Arithmetic Operators](#1-arithmetic-operators)
+  - [2. Assignment Operators](#2-assignment-operators)
+  - [3. Comparison Operators](#3-comparison-operators)
+  - [4. Logical Operators](#4-logical-operators)
+  - [5. Increment and Decrement Operators](#5-increment-and-decrement-operators)
+  - [6. Bitwise Operators](#6-bitwise-operators)
+  - [7. Ternary Operator](#7-ternary-operator)
+  - [8. Type Operators](#8-type-operators)
 - [Control Statements](#control-statements)
   - [if Statement](#if-statement)
   - [if-else Statement](#if-else-statement)
