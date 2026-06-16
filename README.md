@@ -534,7 +534,7 @@ Used to combine conditions.
 | Operator | Description |   |            |
 | -------- | ----------- | - | ---------- |
 | `&&`     | Logical AND |   |            |
-| `        |             | ` | Logical OR |
+| `\|\|`     | Logical OR  |   |            |
 | `!`      | Logical NOT |   |            |
 
 ```javascript
@@ -635,7 +635,7 @@ console.log((10 == 20) ^ (20 == 33)); // 0 (false)
 console.log(~10); // -11 
 console.log(10 << 2); // 40
 console.log(10 >> 2); // 2
-// console.log(10 >>> 2); // 2
+
 ```
 
 ```javascript
@@ -682,82 +682,201 @@ console.log(typeof 100);     // number
 
 
 
-# Control Statements
+# JavaScript Control Statements (Decision Making)
 
-Control statements are used to control the flow of execution.
+Control statements allow a program to make decisions and execute different blocks of code based on conditions.
+
+## Table of Contents
+
+* [if Statement](#1-if-statement)
+* [if...else Statement](#2-ifelse-statement)
+* [if...else if...else Statement](#3-ifelse-ifelse-statement)
+* [Nested if Statement](#4-nested-if-statement)
+* [switch Statement](#5-switch-statement)
+
 
 ---
 
-## if Statement
+## 1. if Statement
+
+The `if` statement executes a block of code only if the specified condition is true.
+
+### Syntax
+
+```javascript
+if (condition) {
+    // code to execute
+}
+```
+
+### Example
 
 ```javascript
 let age = 20;
 
-if(age >= 18)
-{
-    document.write("Can Vote");
+if (age >= 18) {
+    console.log("You are eligible to vote.");
 }
+```
+
+**Output:**
+
+```text
+You are eligible to vote.
 ```
 
 ---
 
-## if-else Statement
+## 2. if...else Statement
+
+The `if...else` statement executes one block if the condition is true and another block if it is false.
+
+### Syntax
 
 ```javascript
-if(age >= 18)
-{
-    document.write("Can Vote");
+if (condition) {
+    // code if true
+} else {
+    // code if false
 }
-else
-{
-    document.write("Cannot Vote");
+```
+
+### Example
+
+```javascript
+let age = 16;
+
+if (age >= 18) {
+    console.log("You can vote.");
+} else {
+    console.log("You cannot vote.");
 }
+```
+
+**Output:**
+
+```text
+You cannot vote.
 ```
 
 ---
 
-## else-if Ladder
+## 3. if...else if...else Statement
+
+Used when multiple conditions need to be checked.
+
+### Syntax
+
+```javascript
+if (condition1) {
+    // code
+} else if (condition2) {
+    // code
+} else {
+    // code
+}
+```
+
+### Example
 
 ```javascript
 let marks = 75;
 
-if(marks >= 90)
-{
-    document.write("A");
+if (marks >= 90) {
+    console.log("Grade A");
+} else if (marks >= 75) {
+    console.log("Grade B");
+} else if (marks >= 50) {
+    console.log("Grade C");
+} else {
+    console.log("Fail");
 }
-else if(marks >= 70)
-{
-    document.write("B");
-}
-else
-{
-    document.write("C");
-}
+```
+
+**Output:**
+
+```text
+Grade B
 ```
 
 ---
 
-## switch Statement
+## 4. Nested if Statement
+
+An `if` statement inside another `if` statement.
+
+### Example
 
 ```javascript
-let day = 2;
+let age = 20;
+let hasLicense = true;
 
-switch(day)
-{
-    case 1:
-        document.write("Monday");
+if (age >= 18) {
+    if (hasLicense) {
+        console.log("You can drive.");
+    } else {
+        console.log("Get a driving license first.");
+    }
+}
+```
+
+**Output:**
+
+```text
+You can drive.
+```
+
+---
+
+## 5. switch Statement
+
+The `switch` statement selects one block of code from multiple options.
+
+### Syntax
+
+```javascript
+switch(expression) {
+    case value1:
+        // code
         break;
 
-    case 2:
-        document.write("Tuesday");
+    case value2:
+        // code
         break;
 
     default:
-        document.write("Invalid Day");
+        // code
 }
 ```
 
----
+### Example
+
+```javascript
+let day = 3;
+
+switch (day) {
+    case 1:
+        console.log("Monday");
+        break;
+
+    case 2:
+        console.log("Tuesday");
+        break;
+
+    case 3:
+        console.log("Wednesday");
+        break;
+
+    default:
+        console.log("Invalid Day");
+}
+```
+
+**Output:**
+
+```text
+Wednesday
+```
 
 # Loops in JavaScript
 
