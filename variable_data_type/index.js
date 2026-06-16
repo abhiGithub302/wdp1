@@ -20,7 +20,7 @@
 // Accessible because age is declared globally
 // console.log("Global Age:", age);
 // document.write("Global Age",age);
-
+// console.log("globl age ",age);
 
 
 
@@ -217,7 +217,25 @@
 // document.write(typeof name);      // string
 // document.write(typeof score);     // number
 // document.write(typeof isPassed);  // boolean
-// document.write(typeof salary);    // object (JavaScript quirk)
+// document.write(typeof salary);    // object (JavaScript quick)
+
+// let city='lko';
+// let city='gkp';
+// document.write(city);
+// let a=3
+// document.write(a++)
+// document.write(a)
+
+// let a=5;
+// document.write(++a);
+// document.write(a++,'<br>')
+
+// document.write(a)
+
+// document.write(a--,'<br>')
+
+document.write((++2) + (3--))
+
 
 
 
