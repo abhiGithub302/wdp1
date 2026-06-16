@@ -21,11 +21,12 @@
   - [6. Bitwise Operators](#6-bitwise-operators)
   - [7. Ternary Operator](#7-ternary-operator)
   - [8. Type Operators](#8-type-operators)
-- [Control Statements](#control-statements)
-  - [if Statement](#if-statement)
-  - [if-else Statement](#if-else-statement)
-  - [else-if Ladder](#else-if-ladder)
-  - [switch Statement](#switch-statement)
+- [Control Statements](#JavaScript Control Statements (Decision Making))
+  - [if Statement](#1-if-statement)
+  - [if...else Statement](#2-ifelse-statement)
+  - [if...else if...else Statement](#3-ifelse-ifelse-statement)
+  - [Nested if Statement](#4-nested-if-statement)
+  - [switch Statement](#5-switch-statement)
 - [Loops in JavaScript](#loops-in-javascript)
   - [for Loop](#for-loop)
   - [while Loop](#while-loop)
@@ -685,14 +686,6 @@ console.log(typeof 100);     // number
 # JavaScript Control Statements (Decision Making)
 
 Control statements allow a program to make decisions and execute different blocks of code based on conditions.
-
-## Table of Contents
-
-* [if Statement](#1-if-statement)
-* [if...else Statement](#2-ifelse-statement)
-* [if...else if...else Statement](#3-ifelse-ifelse-statement)
-* [Nested if Statement](#4-nested-if-statement)
-* [switch Statement](#5-switch-statement)
 
 
 ---
