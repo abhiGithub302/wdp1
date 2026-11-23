@@ -1,22 +1,3 @@
-<<<<<<< HEAD
-## Unit 6 — JavaScript and Angular JS
-
-### Table of Contents
-
-- [6.1. Introduction to JavaScript](#61-introduction-to-javascript)
-- [6.2. Features of JavaScript](#62-features-of-javascripts)
-- [6.3. Variables in JavaScript](#63-variables-in-javascript)
-  - [6.3.1. var Keyword](#631-var-keyword)
-  - [6.3.2. let Keyword](#632-let-keyword)
-  - [6.3.3. const Keyword](#633-const-keyword)
-  - [6.3.4. Difference Between var, let and const](#634-difference-between-var-let-and-const)
-- [6.4. Embedding JavaScript in an HTML Document](#64-embedding-javascript-in-an-html-document)
-- [6.5. Data Types in JavaScript](#65-data-types-in-javascript)
-  - [6.5.1. Primitive Data Types](#651-primitive-data-types)
-- [6.6. typeof Operator](#66-typeof-operator)
-- [6.7. Dynamic Typing](#67-dynamic-typing)
-- [6.8. JavaScript Operators](#68-javascript-operators)
-=======
 # JavaScript Basics Notes
 # Table of Contents
 
@@ -32,7 +13,6 @@
   - [typeof Operator](#typeof-operator)
   - [Dynamic Typing](#dynamic-typing)
 - [JavaScript Operators](#javascript-operators)
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
   - [1. Arithmetic Operators](#1-arithmetic-operators)
   - [2. Assignment Operators](#2-assignment-operators)
   - [3. Comparison Operators](#3-comparison-operators)
@@ -41,11 +21,7 @@
   - [6. Bitwise Operators](#6-bitwise-operators)
   - [7. Ternary Operator](#7-ternary-operator)
   - [8. Type Operators](#8-type-operators)
-<<<<<<< HEAD
-* [6.9. JavaScript Control Statements (Decision Making)](#69-javascript-control-statements-decision-making)
-=======
 * [JavaScript Control Statements (Decision Making)](#javascript-control-statements-decision-making)
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
   * [if Statement](#1-if-statement)
   * [if...else Statement](#2-ifelse-statement)
@@ -54,23 +30,6 @@
   * [if...else if Ladder](#5-ifelse-if-ladder)
   * [switch Statement](#6-switch-statement)
 
-<<<<<<< HEAD
-- [6.10. Loops in JavaScript](#610-loops-in-javascript)
-  - [for Loop](#for-loop)
-  - [while Loop](#while-loop)
-  - [do-while Loop](#do-while-loop)
-  - [6.11. Difference Between Loops](#611-difference-between-loops)
-- [6.12. Jump Statements](#612-jump-statements)
-  - [break](#break)
-  - [continue](#continue)
-- [6.13. Output Methods](#613-output-methods)
-  - [document.write()](#documentwrite)
-  - [console.log()](#consolelog)
-- [6.14. JavaScript Functions](#614-javascript-functions)
-- [6.15. Creating Objects and Arrays in JavaScript](#615-creating-objects-and-arrays-in-javascript)
-- [6.16. JavaScript Popup Boxes](#616-javascript-popup-boxes)
-## 6.14. JavaScript Functions
-=======
 - [Loops in JavaScript](#loops-in-javascript)
   - [for Loop](#for-loop)
   - [while Loop](#while-loop)
@@ -84,7 +43,6 @@
   - [console.log()](#consolelog)
 
 # JavaScript Functions
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 - [What is a Function?](#what-is-a-function)
 - [Function Declaration](#1-function-declaration-function-definition)
@@ -116,9 +74,6 @@
   - [for...of Loop](#forof-loop)
 - [Example: Sum of Array Elements](#example-sum-of-array-elements)
 
-<<<<<<< HEAD
-## 6.1. Introduction to JavaScript
-=======
 ---
 
 # Practice Sets
@@ -129,7 +84,6 @@
 - [Answer Key - Set 2](#answer-key-q1q50)
 
 ## Introduction to JavaScript
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 JavaScript is a lightweight, object-oriented programming language that is used to make web pages dynamic and interactive. With the help of JavaScript, we can create button clicks, form validation, popup messages, animations and many more interactive features.
 
 
@@ -165,11 +119,7 @@ document.write("Hello JavaScript");
 ```
 
 ---
-<<<<<<< HEAD
-## 6.2. Features of JavaScript
-=======
 # Features of Javascripts
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 ### Light weight Language – 
 * Kam memory use karti hai aur fast run hoti hai.
@@ -192,11 +142,7 @@ document.write("Hello JavaScript");
 ### Web Development –
  Websites, web apps, games aur animations banane me use hoti hai.
 
-<<<<<<< HEAD
-## 6.3. Variables in JavaScript
-=======
 # Variables in JavaScript
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 A variable is the name of a memory location where we can store data. OR  Variables are used to store data values.
 
@@ -208,11 +154,7 @@ let name = "Abhi";
 
 ---
 
-<<<<<<< HEAD
-## 6.3.1. var Keyword
-=======
 ## var Keyword
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 ### Features
 
@@ -238,11 +180,7 @@ document.write(age);
 
 ---
 
-<<<<<<< HEAD
-## 6.3.2. let Keyword
-=======
 ## let Keyword
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 ### Features
 
@@ -268,11 +206,7 @@ Kanpur
 
 ---
 
-<<<<<<< HEAD
-## 6.3.3. const Keyword
-=======
 ## const Keyword
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 ### Features
 
@@ -296,11 +230,7 @@ document.write(PI);
 
 ---
 
-<<<<<<< HEAD
-## 6.3.4. Difference Between var, let and const
-=======
 # Difference Between var, let and const
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 | Feature       | var      | let         | const       |
 | ------------- | -------- | ----------- | ----------- |
@@ -309,11 +239,7 @@ document.write(PI);
 | Reassignment  | Allowed  | Allowed     | Not Allowed |
 
 ---
-<<<<<<< HEAD
-## 6.4. Embedding JavaScript in an HTML Document
-=======
 # Embedding JavaScript in an HTML Document
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 There are three main ways to include JavaScript in an HTML document:
 
@@ -422,11 +348,7 @@ function showMessage() {
 
 
 
-<<<<<<< HEAD
-## 6.5. Data Types in JavaScript
-=======
 # Data Types in JavaScript
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 JavaScript supports different data types.
 
@@ -492,11 +414,7 @@ let id = Symbol("id");
 
 ---
 
-<<<<<<< HEAD
-## 6.6. typeof Operator
-=======
 # typeof Operator
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 * 
 Used to check the datatype of a variable.
 
@@ -516,11 +434,7 @@ string
 
 ---
 
-<<<<<<< HEAD
-## 6.7. Dynamic Typing
-=======
 # Dynamic Typing
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 JavaScript is a dynamically typed language.
 
@@ -538,11 +452,7 @@ data = null;
 
 ---
 
-<<<<<<< HEAD
-## 6.8. JavaScript Operators
-=======
 # JavaScript Operators
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 Operators are symbols used to perform operations on variables and values.
 
@@ -776,11 +686,7 @@ console.log(typeof 100);     // number
 
 
 
-<<<<<<< HEAD
-## 6.9. JavaScript Control Statements (Decision Making)
-=======
 # JavaScript Control Statements (Decision Making)
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 Control statements allow a program to make decisions and execute different blocks of code based on conditions.
 
@@ -968,11 +874,7 @@ switch (day) {
 Wednesday
 ```
 
-<<<<<<< HEAD
-## 6.10. Loops in JavaScript
-=======
 # Loops in JavaScript
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 Loops are used to execute a block of code repeatedly.
 
@@ -1038,11 +940,7 @@ while(i <= 5);
 
 ---
 
-<<<<<<< HEAD
-## 6.11. Difference Between Loops
-=======
 # Difference Between Loops
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 | Feature                | for              | while           | do-while                |
 | ---------------------- | ---------------- | --------------- | ----------------------- |
@@ -1052,11 +950,7 @@ while(i <= 5);
 
 ---
 
-<<<<<<< HEAD
-## 6.12. Jump Statements
-=======
 # Jump Statements
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 ## break
 
@@ -1102,11 +996,7 @@ Output
 
 ---
 
-<<<<<<< HEAD
-## 6.13. Output Methods
-=======
 # Output Methods
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 ## document.write()
 
@@ -1124,11 +1014,7 @@ Displays output in browser console.
 console.log("Hello");
 ```
 
-<<<<<<< HEAD
-## 6.14. JavaScript Functions
-=======
 # JavaScript Functions Notes
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 ## What is a Function?
 
@@ -1507,11 +1393,7 @@ const add = (a, b) => a + b;
 - Arrow Functions provide shorter syntax and were introduced in ES6.
 - Functions improve code readability, reusability, and maintainability.
 
-<<<<<<< HEAD
-## 6.15. Creating Objects and Arrays in JavaScript
-=======
 # Creating Objects and Arrays in JavaScript
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 
 # Objects
@@ -1817,11 +1699,7 @@ console.log(totalSum);
 ```
 
 ---
-<<<<<<< HEAD
-## 6.16. JavaScript Popup Boxes
-=======
 # JavaScript Popup Boxes
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
 
 JavaScript Popup Boxes are small dialog boxes used to interact with users.
 
@@ -1983,8 +1861,6 @@ Result
 | Alert     | Display a message    | Message dikhana    |
 | Confirm   | Ask for confirmation | Confirmation lena  |
 | Prompt    | Take user input      | User se input lena |
-<<<<<<< HEAD
-=======
 
 
 
@@ -3786,4 +3662,3 @@ Which filter is used to display currency values?
 
 
 ---
->>>>>>> 9dcb0bb487c355d07f6e580f2e73146cfb6242b2
