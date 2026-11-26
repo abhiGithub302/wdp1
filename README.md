@@ -134,78 +134,88 @@ let name = "Abhi";
 
 ---
 
-## 6.3.1. var Keyword
+## 6.3.1 `var` Keyword
+
+The `var` keyword is used to declare a variable. It allows **redeclaration** and **reassignment** of the same variable.
 
 ### Features
-
-* Function Scoped
-* Redeclaration Allowed
-* Reassignment Allowed
+- Function scoped
+- Redeclaration allowed
+- Reassignment allowed
 
 ### Example
-
 ```javascript
 var age = 25;
+document.write("Initial Age: " + age + "<br>");
 
-var age = 30;
+var age = 30;  // Redeclaration
+document.write("After Redeclaration: " + age + "<br>");
 
-document.write(age);
+age = 35;       // Reassignment
+document.write("After Reassignment: " + age);
 ```
 
-### Output
-
-```text
-30
+### Output:
+```
+Initial Age: 25
+After Redeclaration: 30
+After Reassignment: 35
 ```
 
 ---
 
-## 6.3.2. let Keyword
+## 6.3.2 `let` Keyword
+
+The `let` keyword is used to declare variables whose values **can be changed later**. It **does not allow redeclaration** within the same scope.
 
 ### Features
-
-* Block Scoped
-* Redeclaration Not Allowed
-* Reassignment Allowed
+- Block scoped
+- Redeclaration not allowed in the same scope
+- Reassignment allowed
 
 ### Example
-
 ```javascript
 let city = "Lucknow";
+document.write("Initial City: " + city + "<br>");
 
-city = "Kanpur";
+city = "Kanpur";  // Reassignment
+document.write("Updated City: " + city);
 
+//redeclaration not allow --->throw error
+let city="gkp"
 document.write(city);
 ```
 
-### Output
-
-```text
-Kanpur
+### Output:
+```
+Initial City: Lucknow
+Updated City: Kanpur
 ```
 
 ---
 
-## 6.3.3. const Keyword
+## 6.3.3 `const` Keyword
+
+The `const` keyword is used to declare a variable whose value **cannot be reassigned** after declaration. It must be **initialized at the time of declaration**.
 
 ### Features
-
-* Block Scoped
-* Redeclaration Not Allowed
-* Reassignment Not Allowed
+- Block scoped
+- Redeclaration not allowed in the same scope
+- Reassignment not allowed
 
 ### Example
-
 ```javascript
 const PI = 3.14;
+document.write("Value of PI: " + PI + "<br>");
 
-document.write(PI);
+const days = 7;
+document.write("Days in a Week: " + days);
 ```
 
-### Output
-
-```text
-3.14
+### Output:
+```
+Value of PI: 3.14
+Days in a Week: 7
 ```
 
 ---
@@ -328,88 +338,192 @@ function showMessage() {
 
 
 
-## 6.5. Data Types in JavaScript
+# 6.5 Data Types in JavaScript
 
-JavaScript supports different data types.
+A **data type** defines the type of value a variable stores. JavaScript supports different data types to store numbers, text, true/false values, and other kinds of data.
 
-## Primitive Data Types
+---
 
-### Number 
-* Stores numeric values (integers and decimals).
+## Primitive Data Types(it is used to  store single value)
+
+### 1. Number
+Used to store numeric values, including **integers** and **decimal numbers**.
 
 ```javascript
 let age = 25;
+let price = 99.50;
+
+document.write(age + "<br>");
+document.write(price);
 ```
 
-### String
-* Stores text or characters.
+**Output:**
+```
+25
+99.5
+```
+
+---
+
+### 2. String
+Used to store text. Strings are written inside **single quotes** or **double quotes**.
 
 ```javascript
 let name = "Abhi";
+let city = 'Gorakhpur';
+
+document.write(name + "<br>");
+document.write(city);
 ```
 
-### Boolean
-* Stores true or false.
+**Output:**
+```
+Abhi
+Gorakhpur
+```
+
+---
+
+### 3. Boolean
+Stores only two values: **true** or **false**. It is commonly used in conditions.
+
 ```javascript
 let isPassed = true;
+let isAdult = false;
+
+document.write(isPassed + "<br>");
+document.write(isAdult);
 ```
 
-### Undefined
-* A variable declared but not assigned a value.
+**Output:**
+```
+true
+false
+```
+
+---
+
+### 4. Undefined
+Occurs when a variable is **declared but no value is assigned** to it.
 
 ```javascript
 let marks;
 
+document.write(marks);
+document.write("<br>");
 document.write(typeof marks);
 ```
 
-Output:
-
-```text
+**Output:**
+```
+undefined
 undefined
 ```
 
-### Null
-* Represents an intentionally empty value.
+---
+
+### 5. Null
+Represents an **intentionally empty value**. It is used when we want to indicate that a variable has no value.
+
 ```javascript
-let value = null;
+let result = null;
+
+document.write(result);
+document.write("<br>");
+document.write(typeof result);
 ```
 
-### BigInt
-* Stores very large integers.
+**Output:**
+```
+null
+object
+```
 
-Used for very large integer values.
+> **Note:** In JavaScript, `typeof null` returns `"object"`. This is a historical behavior of JavaScript.
+
+---
+
+### 6. BigInt
+Used to store **very large integer values** that exceed the safe range of the `Number` data type. A number is written with `n` at the end to create a BigInt.
 
 ```javascript
 let population = 12345678901234567890n;
+
+document.write(population);
+document.write("<br>");
+document.write(typeof population);
+```
+
+**Output:**
+```
+12345678901234567890
+bigint
 ```
 
 ---
-### Symbol –
-* Creates unique identifiers.
+
+### 7. Symbol
+Used to create **unique identifiers**. Even if two symbols have the same description, they are **different values**.
 
 ```javascript
-let id = Symbol("id");
+let id1 = Symbol("id");
+let id2 = Symbol("id");
+
+document.write(id1 === id2);
+```
+
+**Output:**
+```
+false
 ```
 
 ---
+## 6.5.2 Non-Primitive Data Types
 
-## 6.6. typeof Operator
-* 
-Used to check the datatype of a variable.
+**Non-primitive data types** are used to store **collections of values** or **structured data**. They can contain multiple values or properties in a single variable.
+
+**Examples:**
+- Object
+- Array
+- Function
+
+---
+
+# 6.6 `typeof` Operator
+
+The `typeof` operator is used to determine the **data type** of a value or variable. It returns the data type as a string.
 
 ### Example
-
 ```javascript
 let name = "Abhi";
+let age = 25;
+let isPassed = true;
 
-document.write(typeof name);
+document.write(typeof name + "<br>");
+document.write(typeof age + "<br>");
+document.write(typeof isPassed);
 ```
 
-Output
-
-```text
+**Output:**
+```
 string
+number
+boolean
+```
+
+---
+
+## Common `typeof` Results
+```
+| Value             | `typeof` Result |
+|-------------------|-----------------|
+| `25`             | `number`        |
+| `"Hello"`        | `string`        |
+| `true`           | `boolean`       |
+| `undefined`       | `undefined`     |
+| `null`           | `object`        |
+| `123n`            | `bigint`        |
+| `Symbol("id")`    | `symbol`        |
 ```
 
 ---
