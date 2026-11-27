@@ -12,6 +12,7 @@
   - [6.3.2. let Keyword](#632-let-keyword)
   - [6.3.3. const Keyword](#633-const-keyword)
   - [6.3.4. Difference Between var, let and const](#634-difference-between-var-let-and-const)
+  - [6.3.5. Variable Naming Conventions in JavaScript](#635-variable-naming-conventions-in-javascript)
 - [6.4. Embedding JavaScript in an HTML Document](#64-embedding-javascript-in-an-html-document)
   - [6.4.1. JavaScript Code Inside the head Tag](#641-javascript-code-inside-head-tag)
   - [6.4.2. JavaScript Code Inside the body Tag](#642-javascript-code-inside-body-tag)
@@ -227,6 +228,41 @@ Days in a Week: 7
 | Scope         | Function | Block       | Block       |
 | Redeclaration | Allowed  | Not Allowed | Not Allowed |
 | Reassignment  | Allowed  | Allowed     | Not Allowed |
+
+
+## 6.3.5 Variable Naming Conventions in JavaScript
+
+**Variable naming conventions** are rules and guidelines used to give **meaningful names** to variables. Good variable names make code **easier to read, understand, and maintain**.
+
+---
+
+### Rules for Naming Variables
+
+1. A variable name can contain **letters, digits, underscores (`_`), and dollar signs (`$`)**.
+2. A variable name **cannot start with a digit**.
+3. **Spaces are not allowed** in variable names.
+4. **JavaScript keywords** such as `let`, `var`, `if`, and `return` cannot be used as variable names.
+5. Variable names are **case-sensitive**. For example, `age` and `Age` are different variables.
+6. Use **meaningful names** that describe the stored value.
+7. Use **camelCase** for variable names containing multiple words.
+
+---
+
+### Examples
+
+```javascript
+// Valid variable names
+let age = 25;
+let studentName = "Abhi";
+let totalMarks = 450;
+let _count = 10;
+let $price = 500;
+
+// Invalid variable names
+// let 2name = "Abhi";       // Starts with a digit
+// let student name = "Abhi"; // Contains space
+// let let = 10;              // Reserved keyword
+```
 
 ---
 ## 6.4. Embedding JavaScript in an HTML Document
