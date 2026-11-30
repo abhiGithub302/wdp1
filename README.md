@@ -663,7 +663,7 @@ console.log(5 <= 10); // true
 
 ## 6.8.4. Logical Operators
 
-Used to combine conditions.
+Used to combine two or more boolean expression or conditions.
 
 | Operator | Description |   |            |
 | -------- | ----------- | - | ---------- |
@@ -679,6 +679,57 @@ console.log(false || false); // false
 console.log(!true); // false
 console.log(!false); // true
 ```
+
+---
+## 6.8.5 JavaScript Truthy and Falsy Values
+
+JavaScript automatically converts **non-Boolean values** into Boolean values when evaluating a condition. This conversion is called **truthy and falsy conversion**.
+
+---
+
+## 1. Truthy and Falsy Values
+
+### Falsy Values
+
+These values behave like `false` in logical operations:
+```
+| Value                | Boolean Conversion |
+|----------------------|------------------|
+|  false               |  false           |
+|   0                  |  false           |
+| " "  (empty string)  |  false           |
+|  null                |  false           |
+|  undefined            | false           |
+|  NaN                  | false           |
+```
+> **Everything else is generally Truthy**,
+
+---
+
+## 2. How `&&` works with non-Boolean values
+
+The `&&` operator checks the **first value**.
+
+- If the first value is **Falsy**, it returns the **first value** without checking the second.
+- If the first value is **Truthy**, it returns the **second value**.
+
+```javascript
+console.log("Hello" && 100);
+console.log(0 && "Hello");
+console.log(true && "JavaScript");
+```
+
+**Output:**
+```
+100
+0
+JavaScript
+```
+
+### Why?
+- `"Hello"` is **truthy**, so it returns the **second value** `100`.
+- `0` is **falsy**, so it returns `0` immediately.
+- `true` is **truthy**, so it returns `"JavaScript"`.
 ## 6.8.5. Increment and Decrement Operators
 
 Increment (`++`) increases a variable's value by 1, while Decrement (`--`) decreases a variable's value by 1.
