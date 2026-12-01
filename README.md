@@ -744,6 +744,12 @@ Used to combine two or more boolean expression or conditions.
 | `\|\|`     | Logical OR  |   |            |
 | `!`      | Logical NOT |   |            |
 
+### Summary
+
+- **AND (`&&`):** Sabhi conditions true hone par hi result `true` aata hai. Agar ek bhi condition false ho, to result `false` hota hai.
+- **OR (`||`):** Kisi bhi ek condition ke true hone par result `true` aata hai. Sabhi conditions false hone par hi result `false` hota hai.
+- **NOT (`!`):** Condition ke result ko reverse kar deta hai. Agar result `true` hai to `false` ho jayega, aur agar `false` hai to `true` ho jayega.
+
 ```javascript
 console.log(true && true); // true
 console.log(true && false); // false
@@ -883,6 +889,16 @@ Bitwise operators work on the binary representation of numbers.
 | `<<`     | Left Shift           | `5 << 1` → `10` |
 | `>>`     | Right Shift          | `5 >> 1` → `2`  |
 | `>>>`    | Unsigned Right Shift | `-5 >>> 1` → `2147483645` |
+
+### Summary
+
+- **Bitwise AND (`&`):** Dono bits `1` hone par hi result `1` aata hai; otherwise `0`.
+- **Bitwise OR (`|`):** Kisi bhi ek bit ke `1` hone par result `1` aata hai; dono `0` hone par `0`.
+- **Bitwise XOR (`^`):** Dono bits different hone par result `1` aata hai; same hone par `0`.
+- **Bitwise NOT (`~`):** Sabhi bits ko reverse kar deta hai, yani `1` ko `0` aur `0` ko `1`.
+- **Left Shift (`<<`):** Bits ko left side shift karta hai, right side mein zeros add hote hain.
+- **Right Shift (`>>`):** Bits ko right side shift karta hai, left side mein sign bit preserve hoti hai.
+- **Unsigned Right Shift (`>>>`):** Bits ko right side shift karta hai aur left side mein zeros add karta hai.
 
 ### Example
 
