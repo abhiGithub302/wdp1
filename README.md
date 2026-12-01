@@ -13,6 +13,9 @@
   - [6.3.3. const Keyword](#633-const-keyword)
   - [6.3.4. Difference Between var, let and const](#634-difference-between-var-let-and-const)
   - [6.3.5. Variable Naming Conventions in JavaScript](#635-variable-naming-conventions-in-javascript)
+  - [6.3.6. Comments in JavaScript](#636-comments-in-javascript)
+  - [6.3.7. Identifiers in JavaScript](#637-identifiers-in-javascript)
+  - [6.3.8. JavaScript Keywords](#638-javascript-keywords)
 - [6.4. Embedding JavaScript in an HTML Document](#64-embedding-javascript-in-an-html-document)
   - [6.4.1. JavaScript Code Inside the head Tag](#641-javascript-code-inside-head-tag)
   - [6.4.2. JavaScript Code Inside the body Tag](#642-javascript-code-inside-body-tag)
@@ -265,6 +268,76 @@ let $price = 500;
 ```
 
 ---
+
+## 6.3.6. Comments in JavaScript
+
+Comments are used to explain code, provide information, or make code easier to understand. Comments are ignored by the JavaScript interpreter and do not affect program execution.
+
+JavaScript supports two types of comments.
+
+### 1. Single-Line Comment
+
+A single-line comment starts with `//`. It is used to write a comment on one line.
+
+**Example:**
+
+```javascript
+// Store student name
+let name = "Abhi";
+
+document.write(name);
+```
+
+### 2. Multi-Line Comment
+
+A multi-line comment starts with `/*` and ends with `*/`. It is used to write comments across multiple lines.
+
+**Example:**
+
+```javascript
+/*
+This program stores student details
+and displays the student's name.
+*/
+let name = "Abhi";
+
+document.write(name);
+```
+
+---
+
+## 6.3.7. Identifiers in JavaScript
+
+An **identifier** is the name given to a variable, function, object, or other programming element to identify it in a JavaScript program.
+
+For example, in `let studentName = "Abhi";`, `studentName` is an identifier.
+
+---
+
+## 6.3.8. JavaScript Keywords
+
+JavaScript keywords are reserved words that have predefined meanings in the language. They are used to perform specific operations and cannot be used as identifiers.
+
+### List of JavaScript Keywords
+
+| Keyword | Keyword | Keyword | Keyword |
+| --- | --- | --- | --- |
+| `var` | `let` | `const` | `if` |
+| `else` | `switch` | `case` | `default` |
+| `for` | `while` | `do` | `break` |
+| `continue` | `function` | `return` | `try` |
+| `catch` | `finally` | `throw` | `new` |
+| `class` | `extends` | `super` | `this` |
+| `import` | `export` | `from` | `as` |
+| `in` | `of` | `instanceof` | `typeof` |
+| `void` | `delete` | `with` | `yield` |
+| `async` | `await` | `static` | `get` |
+| `set` | `true` | `false` | `null` |
+| `debugger` | `enum` | `implements` | `interface` |
+| `package` | `private` | `protected` | `public` |
+
+---
+
 ## 6.4. Embedding JavaScript in an HTML Document
 
 There are three main ways to include JavaScript in an HTML document:

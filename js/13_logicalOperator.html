@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Logical operator</title>
+  </head>
+  <body>
+    <script>
+      console.log(true && true && ""); // f
+      console.log(true && false); // f
+      console.log(true || false || false); // t
+      console.log(false || false); // f
+      console.log(!true); // f
+      console.log(!false); //t
+
+      //truthy and falsy
+
+      document.write(true && "Hello");
+      document.write(0 && "Hello");
+      document.write(true && "JavaScript");
+    </script>
+  </body>
+</html>
