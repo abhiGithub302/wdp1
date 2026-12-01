@@ -882,15 +882,15 @@ console.log(b);   // 6
 
 Bitwise operators work on the binary representation of numbers.
 
-| Operator | Description          | Example         |
-| -------- | -------------------- | --------------- |
-| `&`      | Bitwise AND          | `5 & 1` → `1`   |
-| `\|`     | Bitwise OR           | `5 \| 1` → `5`  |
-| `^`      | Bitwise XOR          | `5 ^ 1` → `4`   |
-| `~`      | Bitwise NOT          | `~5` → `-6`     |
-| `<<`     | Left Shift           | `5 << 1` → `10` |
-| `>>`     | Right Shift          | `5 >> 1` → `2`  |
-| `>>>`    | Unsigned Right Shift | `-5 >>> 1` → `2147483645` |
+| Operator | Description | Example |
+| -------- | ----------- | ------- |
+| `&` | Bitwise AND | `true & false` → `0` |
+| `\|` | Bitwise OR | `true \| false` → `1` |
+| `^` | Bitwise XOR | `true ^ false` → `1` |
+| `~` | Bitwise NOT | `~false` → `-1` |
+| `<<` | Left Shift | `true << 2` → `4` |
+| `>>` | Right Shift | `true >> 1` → `0` |
+| `>>>` | Unsigned Right Shift | `false >>> 1` → `0` |
 
 ### Bitwise Operators Summary
 
