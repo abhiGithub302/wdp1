@@ -874,41 +874,39 @@ console.log(b);   // 6
 
 Bitwise operators work on the binary representation of numbers.
 
-| Operator | Description          | Example                   |                |
-| -------- | -------------------- | ------------------------- | -------------- |
-| `&`      | Bitwise AND          | `5 & 1` → `1`             |                |
-| `        | `                    | Bitwise OR                | `5 \| 1` → `5` |
-| `^`      | Bitwise XOR          | `5 ^ 1` → `4`             |                |
-| `~`      | Bitwise NOT          | `~5` → `-6`               |                |
-| `<<`     | Left Shift           | `5 << 1` → `10`           |                |
-| `>>`     | Right Shift          | `5 >> 1` → `2`            |                |
-<!-- | `>>>`    | Unsigned Right Shift | `-5 >>> 1` → `2147483645` |                | -->
+| Operator | Description          | Example         |
+| -------- | -------------------- | --------------- |
+| `&`      | Bitwise AND          | `5 & 1` → `1`   |
+| `\|`     | Bitwise OR           | `5 \| 1` → `5`  |
+| `^`      | Bitwise XOR          | `5 ^ 1` → `4`   |
+| `~`      | Bitwise NOT          | `~5` → `-6`     |
+| `<<`     | Left Shift           | `5 << 1` → `10` |
+| `>>`     | Right Shift          | `5 >> 1` → `2`  |
+| `>>>`    | Unsigned Right Shift | `-5 >>> 1` → `2147483645` |
 
 ### Example
 
 ```javascript
-console.log((10 == 20) & (20 == 33)); // 0 (false)
-console.log((10 == 20) | (20 == 33)); // 0 (false)
-console.log((10 == 20) ^ (20 == 33)); // 0 (false) 
-console.log(~10); // -11 
-console.log(10 << 2); // 40
-console.log(10 >> 2); // 2
-
+document.write((((10 == 20) & (20 == 33)) === 0) + "<br>");
+document.write((((10 == 20) | (20 == 33)) === 0) + "<br>");
+document.write((((10 == 20) ^ (20 == 33)) === 0) + "<br>");
+document.write((~10) + "<br>");
+document.write((10 << 2) + "<br>");
+document.write((10 >> 2) + "<br>");
+document.write((10 >>> 2) + "<br>");
 ```
 
-```javascript
-let a = 5; // Binary: 0101
-let b = 1; // Binary: 0001
+**Output:**
 
-console.log(a & b);  // 1
-console.log(a | b);  // 5
-console.log(a ^ b);  // 4
-console.log(~a);     // -6
-console.log(a << 1); // 10
-console.log(a >> 1); // 2
+```text
+false
+false
+false
+-11
+40
+2
+2
 ```
-
-
 
 > Bitwise operators are commonly used in low-level programming, performance optimizations, flags, permissions, and binary data manipulation.
 
