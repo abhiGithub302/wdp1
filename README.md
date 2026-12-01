@@ -29,10 +29,10 @@
   - [6.8.2. Assignment Operators](#682-assignment-operators)
   - [6.8.3. Comparison Operators](#683-comparison-operators)
   - [6.8.4. Logical Operators](#684-logical-operators)
-    - [Summary](#summary)
+    - [Logical Operators Summary](#logical-operators-summary)
   - [6.8.5. Increment and Decrement Operators](#685-increment-and-decrement-operators)
   - [6.8.6. Bitwise Operators](#686-bitwise-operators)
-    - [Summary](#summary-1)
+    - [Bitwise Operators Summary](#bitwise-operators-summary)
   - [6.8.7. Ternary Operator](#687-ternary-operator)
   - [6.8.8. Type Operators](#688-type-operators)
 - [6.9. JavaScript Control Statements](#69-javascript-control-statements)
@@ -746,7 +746,7 @@ Used to combine two or more boolean expression or conditions.
 | `\|\|`     | Logical OR  |   |            |
 | `!`      | Logical NOT |   |            |
 
-### Summary
+### Logical Operators Summary
 
 - **AND (`&&`):** Sabhi conditions true hone par hi result `true` aata hai. Agar ek bhi condition false ho, to result `false` hota hai.
 - **OR (`||`):** Kisi bhi ek condition ke true hone par result `true` aata hai. Sabhi conditions false hone par hi result `false` hota hai.
@@ -892,7 +892,7 @@ Bitwise operators work on the binary representation of numbers.
 | `>>`     | Right Shift          | `5 >> 1` → `2`  |
 | `>>>`    | Unsigned Right Shift | `-5 >>> 1` → `2147483645` |
 
-### Summary
+### Bitwise Operators Summary
 
 - **Bitwise AND (`&`):** Dono bits `1` hone par hi result `1` aata hai; otherwise `0`.
 - **Bitwise OR (`|`):** Kisi bhi ek bit ke `1` hone par result `1` aata hai; dono `0` hone par `0`.
