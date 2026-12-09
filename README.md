@@ -1162,6 +1162,14 @@ for(initialization; condition; increment)
 }
 ```
 
+# Three Parts of a `for` Loop
+
+1. **Initialization:** Sets the starting value of the loop variable.
+2. **Condition:** Checks whether the loop should continue.
+3. **Update:** Increases or decreases the loop variable after each iteration.
+
+---
+
 ### Example
 
 ```javascript
@@ -1175,7 +1183,9 @@ for(let i = 1; i <= 5; i++)
 
 ## while Loop
 
-Used when execution depends on a condition.
+The while loop is used to execute a block of code repeatedly as long as the given condition is true.
+
+It is useful when we do not know in advance how many times the loop will execute.
 
 ### Example
 
@@ -1286,282 +1296,283 @@ console.log("Hello");
 
 ## 6.14. JavaScript Functions
 
-## What is a Function?
+## 1. Introduction to Functions
 
-A function is a block of code designed to perform a specific task. Functions help make code reusable, organized, and easier to maintain.
+A **Function** is a block or group of statements that performs a **specific task**. It allows us to write code once and execute it whenever required.
+
+Functions make the program:
+- **Reusable:** We can use the same code multiple times.
+- **Easy to Maintain:** Changes can be made in one place.
+- **Less Repetitive:** Avoids writing the same code again and again.
+- **Easy to Understand:** Divides a large program into smaller parts.
+
+### Real-Life Example:
+
+Suppose we have a **washing machine**. Whenever we press the **Start** button, it performs several tasks like filling water, washing clothes and rinsing.
+
+Similarly, a JavaScript function contains a group of statements that execute when we **call** that function.
 
 ---
 
-# 1. Function Declaration (Function Definition)
+## 2. Defining and Calling a Function
 
-A function is created using the `function` keyword.
+- **Defining a Function:** Creating a function with a name and writing the statements inside it is called defining a function.
+- **Calling a Function:** Executing a function by using its name followed by parentheses `()` is called calling a function.
 
-### Syntax
-
+### Syntax:
 ```javascript
 function functionName() {
-    // code
+    // Code to be executed
 }
 ```
 
-### Example
-
+### Example:
 ```javascript
-function sayMyName() {
-    console.log("abhi");
+// Defining function
+function sayHello() {
+    document.write("Hello, Welcome!");
 }
+
+// Calling function
+sayHello();
 ```
 
-### Function Call
-
-```javascript
-sayMyName();
+### Output:
+```
+Hello, Welcome!
 ```
 
-### Output
+### Explanation:
+- `function` – Keyword used to define a function.
+- `sayHello` – Name of the function.
+- `()` – Parentheses used for parameters.
+- `{ }` – Contains the function body.
+- `sayHello()` – Calls or executes the function.
 
-```text
-abhi
-```
+> **Important:** Function definition alone **does not execute** the code. We must **call** the function to execute it.
 
 ---
 
-# 2. Function with Multiple Statements
+## 3. Calling a Function Using a Button
 
-Functions can contain loops, conditions, and other logic.
+We can also call a JavaScript function when a user clicks an HTML button.
 
-### Example
+### Example:
+```html
+<html>
+<body>
 
-```javascript
-function printCounting() {
-    for(let i = 1; i <= 100; i++) {
-        console.log(i);
-    }
+<script>
+function msg() {
+    alert("Hello! This is a message");
 }
+</script>
 
-printCounting();
+<input type="button" onclick="msg()" value="Call Function">
+
+</body>
+</html>
 ```
 
-### Output
+### Explanation:
+- `msg()` – Defines a function named `msg`.
+- `alert()` – Displays a popup message.
+- `onclick` – Event that executes when the button is clicked.
+- `msg()` inside `onclick` – Calls the function.
 
-```text
-1
-2
-3
-...
+---
+
+## 4. JavaScript Function Arguments
+
+**Arguments** are the actual values passed to a function when calling it.
+
+They allow us to provide different input values to the same function.
+
+### Syntax:
+```javascript
+function functionName(parameter) {
+    // Code to be executed
+}
+
+functionName(argument);
+```
+
+### Example:
+```javascript
+function getCube(number) {
+    alert(number * number * number);
+}
+
+getCube(4);
+```
+
+### Output:
+```
+64
+```
+
+### Explanation:
+- `number` – Parameter that receives the value.
+- `4` – Argument passed while calling the function.
+- `number * number * number` – Calculates the cube.
+- `getCube(4)` – Calls the function with argument `4`.
+
+> **Remember:**
+> - **Parameter:** Variable written during function definition.
+> - **Argument:** Actual value passed during function calling.
+
+---
+
+## 5. Function with Return Value
+
+A function can return a value using the `return` keyword.
+
+The returned value can be stored in a variable or used directly in another statement.
+
+### Syntax:
+```javascript
+function functionName() {
+    return value;
+}
+```
+
+### Example:
+```javascript
+function getInfo() {
+    return "JavaScript is a programming language";
+}
+
+document.write(getInfo());
+```
+
+### Output:
+```
+JavaScript is a programming language
+```
+
+### Explanation:
+- `return` – Keyword used to send a value back from a function.
+- `getInfo()` – Calls the function.
+- `document.write()` – Displays the returned value on the webpage.
+
+### Important Points:
+- `return` sends a value back to the calling statement.
+- After executing `return`, the function **stops**.
+- A function can return numbers, strings, Boolean values, etc.
+
+---
+
+## 6. Adding Parameters to Functions
+
+**Parameters** are variables specified inside the parentheses during function definition.
+
+They are used to accept input values when a function is called.
+
+### Example:
+```javascript
+function addition(a, b) {
+    let sum = a + b;
+    document.write(sum);
+}
+
+addition(10, 20);
+```
+
+### Output:
+```
+30
+```
+
+### Explanation:
+- `a` and `b` are parameters.
+- `10` and `20` are arguments.
+- The function receives these values and performs addition.
+
+We can call the same function with different arguments:
+```javascript
+addition(5, 3);
+addition(10, 20);
+addition(50, 50);
+```
+
+### Output:
+```
+8
+30
 100
 ```
 
 ---
 
-# 3. Function Parameters
+## 7. Difference Between Parameter and Argument
 
-Parameters are variables that receive values when the function is called.
-
-### Example
-
-```javascript
-function printNumber(num) {
-    console.log("Printing Number:", num);
-}
-
-printNumber(5);
-```
-
-### Output
-
-```text
-Printing Number: 5
-```
-
-### Key Terms
-
-| Term | Meaning |
-|--------|---------|
-| Parameter | Variable declared in function definition |
-| Argument | Actual value passed during function call |
-
-Example:
-
-```javascript
-printNumber(5);
-```
-
-- `num` → Parameter
-- `5` → Argument
+| Parameter | Argument |
+|---|---|
+| Defined during function declaration. | Passed during function calling. |
+| Acts as a variable. | Acts as an actual value. |
+| Receives the input value. | Provides the input value. |
+| Example: `a, b` | Example: `10, 20` |
 
 ---
 
-# 4. Function with Multiple Parameters
+## 8. Arrow Function in JavaScript (ES6)
 
-### Example
+An **Arrow Function** is a shorter and simpler way of writing a function in JavaScript. It was introduced in **ES6** (ECMAScript 2015).
 
-```javascript
-function getAverage(num1, num2) {
-    let avg = (num1 + num2) / 2;
-    console.log("Average:", avg);
-}
+Arrow functions use the **arrow symbol `=>`** instead of the `function` keyword.
 
-getAverage(3, 70);
-```
-
-### Output
-
-```text
-Average: 36.5
-```
-
----
-
-# 5. Return Statement
-
-The `return` keyword sends a value back from the function.
-
-### Example
-
-```javascript
-function getSum(a, b, c) {
-    let sum = a + b + c;
-    return sum;
-}
-
-let ans = getSum(1, 2, 3);
-console.log(ans);
-```
-
-### Output
-
-```text
-6
-```
-
-### Important Points
-
-- `return` immediately stops function execution.
-- Any code after `return` is unreachable.
-
-Example:
-
-```javascript
-function test() {
-    return 10;
-
-    console.log("Hello"); // Unreachable code
-}
-```
-
----
-
-# 6. Returning Strings
-
-### Example
-
-```javascript
-function getMyName(firstName, lastName) {
-    let fullName = firstName + " " + lastName;
-    return fullName;
-}
-
-let fullName = getMyName("abhi", "kumar");
-console.log(fullName);
-```
-
-### Output
-
-```text
-abhi kumar
-```
-
----
-
-# 7. Function Expression
-
-A function can be stored inside a variable.
-
-### Syntax
-
-```javascript
-const variableName = function() {
-    // code
-};
-```
-
-### Example
-
-```javascript
-const getMultiplication = function(a, b) {
-    return a * b;
-};
-
-let ans = getMultiplication(2, 20);
-console.log(ans);
-```
-
-### Output
-
-```text
-40
-```
-
-### Characteristics
-
-- Stored inside a variable.
-- Can be passed as an argument.
-- Useful in callbacks and event handling.
-
----
-
-# 8. Function Expression Example
-
-### Square of a Number
-
-```javascript
-let squareNumber = function(num) {
-    return num ** 2;
-};
-
-let ans = squareNumber(5);
-console.log(ans);
-```
-
-### Output
-
-```text
-25
-```
-
----
-
-# 9. Arrow Functions (ES6)
-
-Arrow functions provide a shorter syntax for writing functions.
-
-### Syntax
-
+### Syntax:
 ```javascript
 const functionName = (parameters) => {
-    // code
+    // Code to be executed
 };
 ```
 
-### Example
-
+### Example 1: Arrow Function Without Parameters
 ```javascript
-let getExp = (x, y) => {
-    let ans = x ** y;
-    return ans;
+const sayHello = () => {
+    document.write("Hello, Welcome to JavaScript!");
 };
 
-console.log(getExp(2, 10));
+sayHello();
 ```
 
-### Output
-
-```text
-1024
+### Output:
+```
+Hello, Welcome to JavaScript!
 ```
 
+### Example 2: Arrow Function With Parameters
+```javascript
+const addition = (a, b) => {
+    let sum = a + b;
+    document.write(sum);
+};
+
+addition(10, 20);
+```
+
+### Output:
+```
+30
+```
+
+### Example 3: Arrow Function With Return Value
+```javascript
+const square = (number) => {
+    return number * number;
+};
+
+document.write(square(5));
+```
+
+### Output:
+```
+25
+```
 ---
+
+
 
 # 10. Short Arrow Function
 
