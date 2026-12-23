@@ -3,25 +3,26 @@
 ### Table of Contents
 
 - [6.1. Introduction to JavaScript](#61-introduction-to-javascript)
-  - [Real-Life Examples](#real-life-example)
+  - [Real-Life Example](#real-life-example)
   - [Daily Life Examples](#daily-life-examples)
   - [Uses of JavaScript](#uses-of-javascript)
 - [6.2. Features of JavaScript](#62-features-of-javascript)
 - [6.3. Variables in JavaScript](#63-variables-in-javascript)
-  - [6.3.1. var Keyword](#631-var-keyword)
-  - [6.3.2. let Keyword](#632-let-keyword)
-  - [6.3.3. const Keyword](#633-const-keyword)
+  - [6.3.1. `var` Keyword](#631-var-keyword)
+  - [6.3.2. `let` Keyword](#632-let-keyword)
+  - [6.3.3. `const` Keyword](#633-const-keyword)
   - [6.3.4. Difference Between var, let and const](#634-difference-between-var-let-and-const)
   - [6.3.5. Variable Naming Conventions in JavaScript](#635-variable-naming-conventions-in-javascript)
   - [6.3.6. Comments in JavaScript](#636-comments-in-javascript)
   - [6.3.7. Identifiers in JavaScript](#637-identifiers-in-javascript)
   - [6.3.8. JavaScript Keywords](#638-javascript-keywords)
 - [6.4. Embedding JavaScript in an HTML Document](#64-embedding-javascript-in-an-html-document)
-  - [6.4.1. JavaScript Code Inside the head Tag](#641-javascript-code-inside-head-tag)
-  - [6.4.2. JavaScript Code Inside the body Tag](#642-javascript-code-inside-body-tag)
+  - [6.4.1. JavaScript Code Inside the `<head>` Tag](#641-javascript-code-inside-head-tag)
+  - [6.4.2. JavaScript Code Inside the `<body>` Tag](#642-javascript-code-inside-body-tag)
   - [6.4.3. External JavaScript](#643-external-javascript-using-external-file)
 - [6.5. Data Types in JavaScript](#65-data-types-in-javascript)
-  - [Primitive Data Types](#primitive-data-types)
+  - [Primitive Data Types](#651-primitive-data-types)
+  - [Non-Primitive Data Types](#652-non-primitive-data-types)
 - [6.6. typeof Operator](#66-typeof-operator)
 - [6.7. Dynamic Typing](#67-dynamic-typing)
 - [6.8. JavaScript Operators](#68-javascript-operators)
@@ -29,10 +30,9 @@
   - [6.8.2. Assignment Operators](#682-assignment-operators)
   - [6.8.3. Comparison Operators](#683-comparison-operators)
   - [6.8.4. Logical Operators](#684-logical-operators)
-    - [Logical Operators Summary](#logical-operators-summary)
+  - [6.8.5. Truthy and Falsy Values](#685-javascript-truthy-and-falsy-values)
   - [6.8.5. Increment and Decrement Operators](#685-increment-and-decrement-operators)
   - [6.8.6. Bitwise Operators](#686-bitwise-operators)
-    - [Bitwise Operators Summary](#bitwise-operators-summary)
   - [6.8.7. Ternary Operator](#687-ternary-operator)
   - [6.8.8. Type Operators](#688-type-operators)
 - [6.9. JavaScript Control Statements](#69-javascript-control-statements)
@@ -53,19 +53,46 @@
   - [document.write()](#documentwrite)
   - [console.log()](#consolelog)
 - [6.14. JavaScript Functions](#614-javascript-functions)
-  - [Function Declaration](#1-function-declaration-function-definition)
-  - [Function Parameters](#3-function-parameters)
-  - [Return Statement](#5-return-statement)
-  - [Function Expression](#7-function-expression)
-  - [Arrow Functions](#9-arrow-functions-es6)
+  - [Introduction to Functions](#1-introduction-to-functions)
+  - [Defining and Calling a Function](#2-defining-and-calling-a-function)
+  - [Calling a Function Using a Button](#3-calling-a-function-using-a-button)
+  - [Function Arguments](#4-javascript-function-arguments)
+  - [Function with Return Value](#5-function-with-return-value)
+  - [Adding Parameters to Functions](#6-adding-parameters-to-functions)
+  - [Parameter and Argument](#7-difference-between-parameter-and-argument)
+  - [Arrow Functions](#8-arrow-function-in-javascript-es6)
 - [6.15. Objects and Arrays](#615-objects-and-arrays)
   - [6.15.1. Objects](#6151-objects)
   - [6.15.2. Arrays](#6152-arrays)
-  - [Array Methods](#basic-array-methods)
 - [6.16. JavaScript Popup Boxes](#616-javascript-popup-boxes)
   - [6.16.1. Alert Box](#6161-alert-box)
   - [6.16.2. Confirm Box](#6162-confirm-box)
   - [6.16.3. Prompt Box](#6163-prompt-box)
+- [7.0. Browser Object Model (BOM)](#70-browser-object-model-bom)
+  - [7.1. Introduction to BOM](#71-introduction-to-bom)
+  - [7.2. Window Object](#72-window-object)
+  - [7.3. Methods of Window Object](#73-methods-of-window-object)
+  - [7.4. Document Object Model (DOM)](#74-document-object-model-dom)
+    - [7.4.1. Introduction to DOM](#741-introduction-to-dom)
+    - [7.4.2. Methods of Document Object](#742-methods-of-document-object)
+    - [7.4.3. Accessing Form Field Values](#743-accessing-form-field-values)
+    - [7.4.4. `getElementById()` Method](#744-getelementbyid-method)
+    - [7.4.5. `getElementsByName()` Method](#745-getelementsbyname-method)
+    - [7.4.6. `innerHTML` Property](#746-innerhtml-property)
+    - [7.4.7. Difference Between BOM and DOM](#747-difference-between-bom-and-dom)
+- [8.0. JavaScript Events](#80-javascript-events)
+  - [8.1. Introduction to Events](#81-introduction-to-events)
+  - [8.2. Types of JavaScript Events](#82-types-of-javascript-events)
+    - [8.2.1. Mouse Events](#821-mouse-events)
+    - [8.2.2. Form Events](#822-form-events)
+    - [8.2.3. Window and Document Events](#823-window-and-document-events)
+  - [8.3. Important Points to Remember](#83-important-points-to-remember)
+  - [8.4. JavaScript Form Validation](#84-javascript-form-validation)
+    - [8.4.1. Introduction to Form Validation](#841-introduction-to-form-validation)
+    - [8.4.2. Basic Form Validation](#842-basic-form-validation)
+    - [8.4.3. Confirm Password Validation](#843-confirm-password-validation)
+    - [8.4.4. Number Validation](#844-number-validation)
+    - [8.4.5. Email Validation](#845-email-validation)
 
 ---
 
@@ -455,7 +482,7 @@ A **data type** defines the type of value a variable stores. JavaScript supports
 
 ---
 
-## Primitive Data Types(it is used to  store single value)
+## 6.5.1. Primitive Data Types
 
 ### 1. Number
 Used to store numeric values, including **integers** and **decimal numbers**.
@@ -1766,217 +1793,104 @@ Hello
 
 ## 6.15.2. Arrays
 
-An array stores multiple values in a single variable.
+An Array is a special type of object in JavaScript used to store multiple values in a single variable.
 
-## Creating Arrays
-
-```javascript
-let arr = [1, 2, 3, 4, 5];
-```
-
----
-
-## Array Constructor
+For example, instead of creating separate variables for five student names, we can store all names in one array.
 
 ```javascript
-let brr = new Array("abhi", 100, true);
-```
+let students = ["Amit", "Rahul", "Priya", "Neha"];
 
----
-
-# Basic Array Methods
-
-## push()
-
-Adds element at the end.
-
-```javascript
-arr.push(10);
-```
-
-### Before
-
-```javascript
-[1,2,3]
-```
-
-### After
-
-```javascript
-[1,2,3,10]
-```
-
----
-
-## pop()
-
-Removes last element.
-
-```javascript
-arr.pop();
-```
-
----
-
-## shift()
-
-Removes first element.
-
-```javascript
-arr.shift();
-```
-
----
-
-## unshift()
-
-Adds element at the beginning.
-
-```javascript
-arr.unshift("abhi");
-```
-
----
-
-## splice()
-
-Adds, removes, or replaces elements.
-
-### Syntax
-
-```javascript
-array.splice(startIndex, deleteCount, newElement);
-```
-
-### Example
-
-```javascript
-brr.splice(1, 0, "Kunal");
-```
-
-### Result
-
-```javascript
-["abhi Kumar", "Kunal", 100, true]
-```
-
----
-
-## slice()
-
-Returns a portion of an array.
-
-```javascript
-arr.slice(1, 3);
-```
-
-### Example
-
-```javascript
-[10,20,30,40]
-```
-
-### Output
-
-```javascript
-[20,30]
-```
-
----
-
-
-## forEach()
-
-Executes a function for every element.
-
-```javascript
-arr.forEach((value, index) => {
-    console.log(value, index);
-});
+document.write(students);
 ```
 
 ### Output
 
 ```text
-10 0
-20 1
-30 2
+Amit,Rahul,Priya,Neha
 ```
 
 ---
 
-## for...of Loop
+# Creating Arrays in JavaScript
 
-Used to iterate over iterable objects like arrays and strings.
+There are three ways to create an array in JavaScript.
 
-### Array Example
+## 1. Using Array Literal
+
+An array can be created by using square brackets `[]`. Values are separated by commas.
 
 ```javascript
-let arr = [10,20,30,40];
+let fruits = ["Apple", "Mango", "Banana"];
 
-for(let value of arr) {
-    console.log(value);
-}
+document.write(fruits);
 ```
 
 ### Output
 
 ```text
-10
-20
-30
-40
+Apple,Mango,Banana
 ```
 
 ---
 
-### String Example
+## 2. Using Array Instance (new Array())
+
+An array can also be created using the `new` keyword with the `Array()` object.
 
 ```javascript
-let fullName = "Kumar";
+let colors = new Array("Red", "Green", "Blue");
 
-for(let char of fullName) {
-    console.log(char);
-}
+document.write(colors);
 ```
 
 ### Output
 
 ```text
-b
-a
-b
-b
-a
-r
+Red,Green,Blue
 ```
 
 ---
 
-# Example: Sum of Array Elements
+## 3. Using Array Constructor
+
+An array can be created by calling the `Array` constructor with the `new` keyword.
 
 ```javascript
-let arr = [10,20,30,40,50];
+let numbers = new Array(10, 20, 30, 40);
 
-let getSum = (arr) => {
-    let sum = 0;
-
-    arr.forEach((value) => {
-        sum = sum + value;
-    });
-
-    return sum;
-}
-
-let totalSum = getSum(arr);
-
-console.log(totalSum);
+document.write(numbers);
 ```
 
 ### Output
 
 ```text
-150
+10,20,30,40
+```
+
+### Note
+
+The second and third methods use the same `new Array()` syntax; they are not technically different creation methods. For beginners, the array literal method (`[]`) is generally recommended.
+
+---
+
+# Accessing Array Elements
+
+Each value in an array is called an element. Elements are accessed using their index number. Array indexing starts from `0`.
+
+```javascript
+let fruits = ["Apple", "Mango", "Banana"];
+
+document.write(fruits[0] + "<br>");
+document.write(fruits[1] + "<br>");
+document.write(fruits[2]);
+```
+
+### Output
+
+```text
+Apple
+Mango
+Banana
 ```
 
 ---
@@ -2145,4 +2059,754 @@ Result
 
 ---
 
+## 7.0. Browser Object Model (BOM)
 
+## 7.1 Introduction to BOM
+
+The Browser Object Model (BOM) allows JavaScript to interact with the web browser.
+
+The `window` object is the main object of BOM. It represents the browser window and is automatically created by the browser.
+
+Using BOM, JavaScript can display messages, open new windows, access browser information and perform other browser-related operations.
+
+### Main BOM Objects
+```
+| Object       | Description                                      |
+|--------------|--------------------------------------------------|
+| `window`     | Represents the browser window.                  |
+| `document`   | Represents the HTML document.                    |
+| `history`    | Provides access to browser history.             |
+| `location`   | Provides information about the current URL.     |
+| `navigator`  | Provides information about the browser.         |
+| `screen`     | Provides information about the user's screen.   |
+```
+---
+
+## 7.2 Window Object
+
+The `window` object is the top-level object of BOM. It provides several methods to perform operations on the browser window.
+
+**Important:** Writing `window.` before a window method is optional.
+
+```javascript
+window.alert("Welcome to NIELIT!");
+```
+
+The above statement can also be written as:
+
+```javascript
+alert("Welcome to NIELIT!");
+```
+
+Both statements perform the same operation.
+
+---
+
+## 7.3 Methods of Window Object
+```
+| Method           | Description                                                        |
+|------------------|--------------------------------------------------------------------|
+| `alert()`        | Displays a message box with an OK button.                          |
+| `confirm()`      | Displays a message box with OK and Cancel buttons.                 |
+| `prompt()`       | Displays a dialog box to accept user input.                        |
+| `open()`         | Opens a new browser window or tab.                                 |
+| `close()`        | Closes the current window, subject to browser restrictions.        |
+| `setTimeout()`   | Executes a function once after a specified time.                   |
+```
+### Example: Using Window Methods
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>BOM Example</title>
+
+    <script>
+        // Display message after 2 seconds
+        function msg() {
+            setTimeout(function() {
+                alert("Welcome to NIELIT!");
+            }, 2000);
+        }
+
+        // Open NIELIT website
+        function openPage() {
+            window.open("https://www.nielit.gov.in");
+        }
+    </script>
+</head>
+<body>
+
+    <input type="button" value="Timer" onclick="msg()">
+
+    <input type="button" value="Open Website" onclick="openPage()">
+
+</body>
+</html>
+```
+
+### Explanation
+
+- `msg()` calls the `setTimeout()` method.
+- `2000` represents 2000 milliseconds (2 seconds).
+- The alert message appears after 2 seconds.
+- `openPage()` opens the NIELIT website in a new window or tab.
+
+---
+
+## 7.4 Document Object Model (DOM)
+
+### 7.4.1 Introduction to DOM
+
+The Document Object Model (DOM) is a programming interface that represents an HTML document as a tree of objects.
+
+JavaScript uses DOM to access and modify HTML elements, content, attributes and styles dynamically.
+
+In simple words, DOM allows JavaScript to change the content and appearance of a webpage without manually editing the HTML code.
+
+Example: Changing a heading when a user clicks a button.
+
+---
+
+### 7.4.2 Methods of Document Object
+
+The `document` object provides different methods to access and modify HTML elements.
+```
+| Method                    | Description                                      |
+|---------------------------|--------------------------------------------------|
+| `write()`                 | Writes content directly into the document.      |
+| `writeln()`               | Writes content followed by a newline character. |
+| `getElementById()`        | Selects an element using its ID.                 |
+| `getElementsByName()`     | Selects elements using their name.               |
+| `getElementsByTagName()`  | Selects elements using their HTML tag name.      |
+| `getElementsByClassName()`| Selects elements using their class name.         |
+```
+---
+
+### 7.4.3 Accessing Form Field Values
+
+JavaScript can access the value entered by a user in an HTML form.
+
+#### Syntax
+
+```javascript
+document.formName.fieldName.value;
+```
+
+#### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+    function printvalue() {
+        var name = document.form1.name.value;
+
+        alert("Welcome: " + name);
+    }
+</script>
+
+<form name="form1">
+    Enter Name:
+    <input type="text" name="name">
+
+    <input type="button" value="Print Name"
+           onclick="printvalue()">
+</form>
+
+</body>
+</html>
+```
+
+#### Explanation
+
+- `document` represents the HTML document.
+- `form1` is the name of the form.
+- `name` is the name of the input field.
+- `value` retrieves the text entered by the user.
+- `alert()` displays the entered name.
+
+---
+
+### 7.4.4 getElementById() Method
+
+The `getElementById()` method selects an HTML element using its unique ID.
+
+#### Syntax
+
+```javascript
+document.getElementById("elementID");
+```
+
+#### Example: Calculate the Square of a Number
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+    function getsquare() {
+        var n = document.getElementById("number").value;
+
+        alert("Square = " + (n * n));
+    }
+</script>
+
+Enter Number:
+<input type="text" id="number">
+
+<input type="button" value="Calculate Square"
+       onclick="getsquare()">
+
+</body>
+</html>
+```
+
+#### Explanation
+
+1. The user enters a number.
+2. `getElementById("number")` selects the input field.
+3. `.value` retrieves the entered number.
+4. `n * n` calculates its square.
+5. `alert()` displays the result.
+
+---
+
+### 7.4.5 getElementsByName() Method
+
+The `getElementsByName()` method selects all HTML elements having the specified name.
+
+#### Syntax
+
+```javascript
+document.getElementsByName("elementName");
+```
+
+#### Example: Count Radio Buttons
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+    function totalelements() {
+        var allgenders =
+            document.getElementsByName("gender");
+
+        alert("Total Genders: " + allgenders.length);
+    }
+</script>
+
+Male:
+<input type="radio" name="gender" value="male">
+
+Female:
+<input type="radio" name="gender" value="female">
+
+<input type="button" value="Count"
+       onclick="totalelements()">
+
+</body>
+</html>
+```
+
+#### Output
+
+```text
+Total Genders: 2
+```
+
+#### Explanation
+
+- `getElementsByName("gender")` selects both radio buttons.
+- `.length` returns the total number of selected elements.
+- Therefore, the output is `2`.
+
+---
+
+### 7.4.6 innerHTML Property
+
+The `innerHTML` property is used to get or change the HTML content inside an element.
+
+#### Example: Change Paragraph Content
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p id="demo">Old Text</p>
+
+<script>
+    document.getElementById("demo").innerHTML =
+        "<b>New Text</b>";
+</script>
+
+</body>
+</html>
+```
+
+#### Output
+
+```text
+New Text
+```
+
+#### Explanation
+
+- `getElementById("demo")` selects the paragraph.
+- `innerHTML` accesses its content.
+- The old text is replaced with the new text.
+- The `b` tag displays the new text in bold.
+
+---
+
+### 7.4.7 Difference Between BOM and DOM
+```
+| BOM (Browser Object Model)       | DOM (Document Object Model)          |
+|----------------------------------|--------------------------------------|
+| Browser Object Model             | Document Object Model                |
+| Used to interact with the browser. | Used to interact with the webpage. |
+| Main object is `window`.         | Main object is `document`.           |
+| Provides browser-related features. | Provides document-related features. |
+| Example: `alert()`               | Example: `getElementById()`          |
+```
+---
+
+
+## 8.0. JavaScript Events
+
+## 8.1 Introduction to Events
+
+An event is an action or occurrence that happens in the browser due to user interaction or browser activity.
+
+For example:
+
+- Clicking a button.
+- Moving the mouse over an element.
+- Entering text in an input field.
+- Submitting a form.
+- Loading a webpage.
+
+An event handler is a JavaScript instruction or function that executes when a particular event occurs.
+
+### Example
+
+```html
+<input type="button" value="Click Me"
+       onclick="alert('Welcome to NIELIT!')">
+```
+
+### Explanation
+
+- `onclick` is an event handler.
+- It executes when the user clicks the button.
+- `alert()` displays a message.
+
+---
+
+## 8.2 Types of JavaScript Events
+
+JavaScript events can be grouped into three main categories.
+
+### 8.2.1 Mouse Events
+
+Mouse events occur when the user performs an action using the mouse.
+```
+| Event       | Event Handler  | Description                                                |
+|-------------|----------------|------------------------------------------------------------|
+| Click       | `onclick`      | Occurs when the mouse is clicked on an element.            |
+| Mouse Over  | `onmouseover`  | Occurs when the mouse pointer moves over an element.       |
+| Mouse Out   | `onmouseout`   | Occurs when the mouse pointer leaves an element.           |
+| Mouse Down  | `onmousedown`  | Occurs when a mouse button is pressed.                     |
+| Mouse Up    | `onmouseup`    | Occurs when a mouse button is released.                    |
+| Mouse Move  | `onmousemove`  | Occurs when the mouse pointer moves.                       |
+```
+#### Example: Mouse Events
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<!-- Click Event -->
+<input type="button" value="Click Me"
+       onclick="alert('Button Clicked!')">
+
+<!-- Mouse Over Event -->
+<p onmouseover="this.style.color='red'">
+    Move the mouse over this text.
+</p>
+
+<!-- Mouse Out Event -->
+<p onmouseout="this.style.color='blue'">
+    Move the mouse away from this text.
+</p>
+
+</body>
+</html>
+```
+
+#### Explanation
+
+- `onclick` displays a message when the button is clicked.
+- `onmouseover` changes the text colour to red.
+- `onmouseout` changes the text colour to blue when the pointer leaves.
+
+---
+
+### 8.2.2 Form Events
+
+Form events occur when a user interacts with HTML form elements such as input fields, buttons and forms.
+```
+| Event   | Event Handler | Description                                                   |
+|---------|---------------|---------------------------------------------------------------|
+| Focus   | `onfocus`     | Occurs when an input element receives focus.                  |
+| Blur    | `onblur`      | Occurs when an input element loses focus.                     |
+| Change  | `onchange`    | Occurs when the value of an element is changed and committed. |
+| Submit  | `onsubmit`    | Occurs when a form is submitted.                              |
+```
+#### Example: Form Events
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+Enter Name:
+<input type="text"
+       onfocus="this.style.background='aqua'"
+       onblur="this.style.background='white'"
+       onchange="alert('Name Changed!')">
+
+</body>
+</html>
+```
+
+#### Explanation
+
+- `onfocus` changes the input background to aqua when the user selects the field.
+- `onblur` changes the background to white when the user leaves the field.
+- `onchange` displays a message when the input value is changed and committed.
+
+---
+
+### 8.2.3 Window and Document Events
+
+These events occur due to browser or webpage activities.
+```
+| Event  | Event Handler | Description                                                       |
+|--------|---------------|-------------------------------------------------------------------|
+| Load   | `onload`      | Occurs when the page and its dependent resources finish loading.  |
+| Unload | `onunload`    | Occurs when the document is being unloaded.                       |
+| Resize | `onresize`    | Occurs when the browser window is resized.                        |
+```
+#### Example: Window Events
+
+```html
+<!DOCTYPE html>
+<html>
+<body onload="alert('Page Successfully Loaded')"
+      onresize="console.log('Window Resized')">
+
+<h2>Welcome to NIELIT!</h2>
+
+</body>
+</html>
+```
+
+#### Explanation
+
+- `onload` displays a message after the page finishes loading.
+- `onresize` runs when the browser window size changes.
+- The resize message appears in the browser console.
+
+---
+
+## 8.3 Important Points to Remember
+
+- An event is an action or occurrence in the browser.
+- An event handler executes code when an event occurs.
+- `onclick` is used for mouse clicks.
+- `onmouseover` occurs when the pointer enters an element.
+- `onfocus` occurs when an input field receives focus.
+- `onchange` occurs when an input value is changed and committed.
+- `onsubmit` occurs when a form is submitted.
+- `onload` occurs when the page finishes loading.
+
+---
+
+## 8.4 JavaScript Form Validation
+
+### 8.4.1 Introduction to Form Validation
+
+Form Validation is the process of checking user-entered data before submitting a form.
+
+JavaScript validation helps ensure that users enter correct and complete information.
+
+For example:
+
+- Name should not be empty.
+- Password should contain at least 6 characters.
+- Confirm password should match the original password.
+- Mobile number should contain numeric values.
+- Email address should follow an acceptable format.
+
+#### Why is Form Validation Required?
+
+1. To prevent empty or incorrect data.
+2. To improve data accuracy.
+3. To provide immediate feedback to users.
+4. To reduce unnecessary requests to the server.
+
+**Important:** Client-side validation improves user experience, but server-side validation is also necessary because JavaScript validation can be bypassed.
+
+---
+
+### 8.4.2 Basic Form Validation
+
+This example checks whether the name field is empty and whether the password contains at least 6 characters.
+
+#### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation</title>
+
+    <script>
+        function validateform() {
+
+            var name = document.myform.name.value;
+            var password = document.myform.password.value;
+
+            if (name == null || name == "") {
+                alert("Name can't be blank");
+                return false;
+            }
+            else if (password.length < 6) {
+                alert("Password must be at least 6 characters long.");
+                return false;
+            }
+
+            return true;
+        }
+    </script>
+</head>
+
+<body>
+
+<form name="myform" onsubmit="return validateform()">
+
+    Name:
+    <input type="text" name="name"><br><br>
+
+    Password:
+    <input type="password" name="password"><br><br>
+
+    <input type="submit" value="Register">
+
+</form>
+
+</body>
+</html>
+```
+
+#### Explanation
+
+1. `document.myform.name.value` retrieves the entered name.
+2. `document.myform.password.value` retrieves the password.
+3. `name == ""` checks whether the name is empty.
+4. `password.length` returns the number of characters in the password.
+5. `return false` stops form submission.
+6. `return true` allows form submission.
+
+#### Remember
+
+- `return false` → Stops form submission.
+- `return true` → Allows form submission.
+
+---
+
+### 8.4.3 Confirm Password Validation
+
+Confirm password validation checks whether the password and re-entered password are the same.
+
+#### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+    function matchpass() {
+
+        var p1 = document.f1.password.value;
+        var p2 = document.f1.password2.value;
+
+        if (p1 == p2) {
+            return true;
+        }
+
+        alert("Password must be same!");
+        return false;
+    }
+</script>
+
+<form name="f1" onsubmit="return matchpass()">
+
+    Password:
+    <input type="password" name="password"><br><br>
+
+    Confirm Password:
+    <input type="password" name="password2"><br><br>
+
+    <input type="submit" value="Register">
+
+</form>
+
+</body>
+</html>
+```
+
+#### Explanation
+
+- `p1` stores the original password.
+- `p2` stores the confirm password.
+- `p1 == p2` compares both passwords.
+- If both match, the form is submitted.
+- Otherwise, an alert message is displayed and submission is stopped.
+
+---
+
+### 8.4.4 Number Validation
+
+Number validation checks whether the entered value is numeric.
+
+JavaScript provides the `isNaN()` function to check whether a value is Not-a-Number.
+
+#### Syntax
+
+```javascript
+isNaN(value);
+```
+
+- Returns `true` if the value is not a valid number.
+- Returns `false` if the value can be converted to a number.
+
+#### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+    function validate() {
+
+        var num = document.myform.num.value;
+
+        if (num.trim() == "" || isNaN(num)) {
+            document.getElementById("numloc").innerHTML =
+                "Enter numeric value only";
+
+            return false;
+        }
+
+        return true;
+    }
+</script>
+
+<form name="myform" onsubmit="return validate()">
+
+    Enter Number:
+    <input type="text" name="num">
+
+    <span id="numloc"></span><br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
+```
+
+#### Explanation
+
+- `isNaN(num)` checks whether the entered value is non-numeric.
+- `getElementById("numloc")` selects the span element.
+- `innerHTML` displays the validation message.
+- `return false` prevents form submission.
+
+---
+
+### 8.4.5 Email Validation
+
+Email validation checks whether an entered email address follows a basic acceptable format.
+
+#### Basic Rules (as used in this example)
+
+1. Email must contain `@`.
+2. At least one character must appear before `@`.
+3. A dot (`.`) must appear after `@`.
+4. At least two characters must appear after the last dot.
+
+#### Example
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<script>
+    function validateemail() {
+
+        var x = document.myform.email.value;
+
+        var atposition = x.indexOf("@");
+        var dotposition = x.lastIndexOf(".");
+
+        if (atposition < 1 ||
+            dotposition < atposition + 2 ||
+            dotposition + 2 >= x.length) {
+
+            alert("Please enter a valid e-mail address");
+            return false;
+        }
+
+        return true;
+    }
+</script>
+
+<form name="myform" onsubmit="return validateemail()">
+
+    Enter Email:
+    <input type="text" name="email"><br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+
+</body>
+</html>
+```
+
+#### Explanation
+
+- `indexOf("@")` returns the position of the first `@`.
+- `lastIndexOf(".")` returns the position of the last dot.
+- `atposition < 1` checks that at least one character appears before `@`.
+- `dotposition < atposition + 2` checks that the dot is sufficiently after `@`.
+- `dotposition + 2 >= x.length` checks that at least two characters appear after the last dot.
+- If any condition is true, the email is rejected.
+
+**Note:** This is a basic educational email check, not a complete email validation standard. In real applications, use appropriate HTML validation and verify the email on the server.
+
+---
